@@ -2,5 +2,16 @@
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
 
-/FountainCityBakery/Form1.cs
-/.vs
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build directories
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio test results
+TestResults/
