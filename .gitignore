@@ -1,0 +1,22 @@
+################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build directories
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio test results
+TestResults/
+/FountainCityBakery/obj/
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.AssemblyInfoInputs.cache
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.AssemblyInfo.cs
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.GlobalUsings.g.cs
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.GeneratedMSBuildEditorConfig.editorconfig
