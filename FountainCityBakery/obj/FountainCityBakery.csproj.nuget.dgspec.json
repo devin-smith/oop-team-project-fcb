@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\devin\\Source\\Repos\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj": {}
+    "C:\\Users\\devin\\OneDrive - faulkner.edu\\oo-programming\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj": {}
   },
   "projects": {
-    "C:\\Users\\devin\\Source\\Repos\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj": {
+    "C:\\Users\\devin\\OneDrive - faulkner.edu\\oo-programming\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\devin\\Source\\Repos\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj",
+        "projectUniqueName": "C:\\Users\\devin\\OneDrive - faulkner.edu\\oo-programming\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj",
         "projectName": "FountainCityBakery",
-        "projectPath": "C:\\Users\\devin\\Source\\Repos\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj",
+        "projectPath": "C:\\Users\\devin\\OneDrive - faulkner.edu\\oo-programming\\oop-team-project-fcb\\FountainCityBakery\\FountainCityBakery.csproj",
         "packagesPath": "C:\\Users\\devin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\devin\\Source\\Repos\\oop-team-project-fcb\\FountainCityBakery\\obj\\",
+        "outputPath": "C:\\Users\\devin\\OneDrive - faulkner.edu\\oo-programming\\oop-team-project-fcb\\FountainCityBakery\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
