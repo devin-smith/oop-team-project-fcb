@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FountainCityBakery")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ee503c40bf8e15ea81904d87856fc15584bec5c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e9e1c1ec31fd29dab31b88b1efd1dcf3698c471")]
 [assembly: System.Reflection.AssemblyProductAttribute("FountainCityBakery")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FountainCityBakery")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
