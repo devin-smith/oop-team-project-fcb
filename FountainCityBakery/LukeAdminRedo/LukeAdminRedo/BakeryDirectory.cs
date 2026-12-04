@@ -42,6 +42,7 @@ namespace LukeAdminRedo
         private void btnCottonGin_Click(object sender, EventArgs e)
         {
             //for cotton gin, we will open a new form that will show the menu for that bakery
+            
         }
 
         private void btnCaptialHill_Click(object sender, EventArgs e)
@@ -57,7 +58,7 @@ namespace LukeAdminRedo
         private void btnRiversTrail_Click(object sender, EventArgs e)
         {
             //for rivers trail, we will open a new form that will show the menu for that bakery
-            Application.Run(new Olive)
+            
 
         }
 

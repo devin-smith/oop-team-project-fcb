@@ -1,6 +1,6 @@
 #nullable disable
 
-namespace OliveBranchBakes.Forms
+namespace FountainCityBakery.Forms
 {
 
 partial class AdminConsoleForm
