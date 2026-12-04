@@ -23,3 +23,8 @@ TestResults/
 /FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.GeneratedMSBuildEditorConfig.editorconfig
 /FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.GlobalUsings.g.cs
 /.gitignore
+/FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.designer.runtimeconfig.json
+/FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
+/FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
+/FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
