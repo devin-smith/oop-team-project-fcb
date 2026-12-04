@@ -28,3 +28,6 @@ TestResults/
 /FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
 /FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
 /FountainCityBakery/obj/FountainCityBakery.csproj.nuget.g.targets
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.assets.cache
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.GlobalUsings.g.cs
+/FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.GeneratedMSBuildEditorConfig.editorconfig
