@@ -8,14 +8,4 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Compile Remove="branches\LukeAdminRedo\LukeAdminRedo\obj\**" />
-    <EmbeddedResource Remove="branches\LukeAdminRedo\LukeAdminRedo\obj\**" />
-    <None Remove="branches\LukeAdminRedo\LukeAdminRedo\obj\**" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="branches\LukeAdminRedo\LukeAdminRedo\" />
-  </ItemGroup>
-
 </Project>
