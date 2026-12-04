@@ -1,7 +1,7 @@
-using OliveBranchBakes.Models;
-using OliveBranchBakes.Services;
+using FountainCityBakery.Models;
+using FountainCityBakery.Services;
 
-namespace OliveBranchBakes.Forms;
+namespace FountainCityBakery.Forms;
 
 /// <summary>
 /// Baker console layout prototype using sample data only (the real data arrives in Phase 4).

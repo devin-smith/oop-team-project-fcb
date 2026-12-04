@@ -1,4 +1,4 @@
-﻿namespace OliveBranchBakes.Forms
+﻿namespace FountainCityBakery.Forms
 {
     partial class AdminLoginForm
     {
