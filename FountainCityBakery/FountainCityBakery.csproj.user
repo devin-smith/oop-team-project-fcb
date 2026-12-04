@@ -4,6 +4,12 @@
     <Compile Update="branches\cottongin\AdminConsoleForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="branches\heritagepark\AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
