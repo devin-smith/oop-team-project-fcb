@@ -1,4 +1,4 @@
-﻿namespace OliveBranchBakes.Forms
+﻿namespace OliveBranchBakes.Branches.HeritagePark.Forms
 {
     partial class AdminConsoleForm
     {

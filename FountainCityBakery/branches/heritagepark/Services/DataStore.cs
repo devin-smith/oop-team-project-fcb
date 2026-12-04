@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 using System.Text.Json;
-using OliveBranchBakes.Models;
+using FountainCityBakery.Models;
 
-namespace OliveBranchBakes.Services
+namespace FountainCityBakery.Services
 {
     public class DataStore
     {
@@ -26,7 +26,7 @@ namespace OliveBranchBakes.Services
             string dataFolder = Path.Combine(
                 Environment.GetFolderPath(
                     Environment.SpecialFolder.LocalApplicationData),
-                "OliveBranchBakes"
+                "FountainCityBakery"
             );
 
             Directory.CreateDirectory(dataFolder);

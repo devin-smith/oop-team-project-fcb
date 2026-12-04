@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace OliveBranchBakes.Models
+namespace FountainCityBakery.Models
 {
     // Defines the allowed stages of an order.
     public enum OrderStatus

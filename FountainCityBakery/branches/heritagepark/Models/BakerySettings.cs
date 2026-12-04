@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace OliveBranchBakes.Models
+namespace FountainCityBakery.Models
 {
     // THIS CLASS IS DESIGNED TO ESTABLISH BUSINESS RULES FOR THE BAKERY APPLICATION.
     public class BakerySettings
