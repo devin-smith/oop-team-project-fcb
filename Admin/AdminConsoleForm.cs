@@ -60,10 +60,19 @@ namespace FountainCityBakery.Admin
 
         private void buttonHeritagePark_Click(object sender, EventArgs e)
         {
-            MessageBox.Show(
-                "Heritage Park branch is coming soon.",
-                "Heritage Park"
-            );
+            Hide();
+
+            try
+            {
+                using (var branch = new Branches.HeritagePark.Forms.AdminLoginForm())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
         }
     }
 }
