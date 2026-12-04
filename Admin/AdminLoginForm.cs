@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FountainCityBakery.Classes;
 
 namespace FountainCityBakery.Admin
 {
@@ -15,6 +16,35 @@ namespace FountainCityBakery.Admin
         public AdminLoginForm()
         {
             InitializeComponent();
+
+            // Configure login controls
+            buttonSignIn.Enabled = true;
+            textBoxPassword.UseSystemPasswordChar = true;
+            AcceptButton = buttonSignIn;
+
+            // Apply centralized theme
+            AdminTheme.Apply(this);
+
+            // Window title
+            Text = AdminTheme.CompanyName + " - " + AdminTheme.LoginTitle;
+
+            // Header and branding
+            label1.Text = AdminTheme.CompanyName;
+            label1.Font = AdminTheme.TitleFont;
+            label2.Text = AdminTheme.Tagline;
+            label3.Text = AdminTheme.LoginTitle;
+
+            // Login section
+            label4.Text = AdminTheme.SignInText;
+            label4.Font = AdminTheme.HeadingFont;
+            label5.Text = AdminTheme.UsernameText;
+            label6.Text = AdminTheme.PasswordText;
+
+            // Sign In button
+            buttonSignIn.Text = AdminTheme.SignInText.ToUpper();
+
+            // Header divider
+            flowLayoutPanel1.BackColor = AdminTheme.SecondaryColor;
         }
 
         private void AdminLoginForm_Load(object sender, EventArgs e)
@@ -49,6 +79,11 @@ namespace FountainCityBakery.Admin
                 textBoxPassword.Clear();
                 textBoxPassword.Focus();
             }
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

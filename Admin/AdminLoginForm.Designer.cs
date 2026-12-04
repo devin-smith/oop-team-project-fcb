@@ -28,26 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminLoginForm));
             pictureBox1 = new PictureBox();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
-            flowLayoutPanel1 = new FlowLayoutPanel();
-            panel1 = new Panel();
             label4 = new Label();
             label5 = new Label();
             label6 = new Label();
             textBoxUsername = new TextBox();
             textBoxPassword = new TextBox();
             buttonSignIn = new Button();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            pictureBox2 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // pictureBox1
             // 
+            pictureBox1.Image = Properties.Resources.pratts_bakery_fountain;
             pictureBox1.Location = new Point(40, 34);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(100, 85);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
@@ -55,7 +59,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(146, 34);
+            label1.Location = new Point(146, 53);
             label1.Name = "label1";
             label1.Size = new Size(251, 32);
             label1.TabIndex = 1;
@@ -64,7 +68,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(149, 66);
+            label2.Location = new Point(149, 85);
             label2.Name = "label2";
             label2.Size = new Size(213, 17);
             label2.TabIndex = 2;
@@ -79,26 +83,11 @@
             label3.TabIndex = 3;
             label3.Text = "Admin Login";
             // 
-            // flowLayoutPanel1
-            // 
-            flowLayoutPanel1.Location = new Point(40, 126);
-            flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(715, 11);
-            flowLayoutPanel1.TabIndex = 0;
-            // 
-            // panel1
-            // 
-            panel1.Location = new Point(40, 144);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(322, 314);
-            panel1.TabIndex = 4;
-            panel1.Paint += panel1_Paint;
-            // 
             // label4
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(368, 144);
+            label4.Location = new Point(456, 145);
             label4.Name = "label4";
             label4.Size = new Size(75, 25);
             label4.TabIndex = 5;
@@ -107,16 +96,17 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(368, 199);
+            label5.Location = new Point(456, 181);
             label5.Name = "label5";
             label5.Size = new Size(67, 17);
             label5.TabIndex = 6;
             label5.Text = "Username";
+            label5.Click += label5_Click;
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(371, 287);
+            label6.Location = new Point(455, 238);
             label6.Name = "label6";
             label6.Size = new Size(64, 17);
             label6.TabIndex = 7;
@@ -124,49 +114,72 @@
             // 
             // textBoxUsername
             // 
-            textBoxUsername.Location = new Point(372, 221);
+            textBoxUsername.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBoxUsername.Location = new Point(456, 201);
             textBoxUsername.Name = "textBoxUsername";
-            textBoxUsername.Size = new Size(300, 25);
+            textBoxUsername.Size = new Size(300, 29);
             textBoxUsername.TabIndex = 8;
             // 
             // textBoxPassword
             // 
-            textBoxPassword.Location = new Point(372, 307);
+            textBoxPassword.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textBoxPassword.Location = new Point(456, 258);
             textBoxPassword.Name = "textBoxPassword";
-            textBoxPassword.Size = new Size(300, 25);
+            textBoxPassword.Size = new Size(300, 29);
             textBoxPassword.TabIndex = 9;
             // 
             // buttonSignIn
             // 
             buttonSignIn.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            buttonSignIn.Location = new Point(372, 411);
+            buttonSignIn.Location = new Point(451, 414);
             buttonSignIn.Name = "buttonSignIn";
-            buttonSignIn.Size = new Size(300, 45);
+            buttonSignIn.Size = new Size(305, 45);
             buttonSignIn.TabIndex = 10;
             buttonSignIn.Text = "SIGN IN";
             buttonSignIn.UseVisualStyleBackColor = true;
             buttonSignIn.Click += buttonSignIn_Click;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.BackColor = Color.OliveDrab;
+            flowLayoutPanel1.Location = new Point(45, 133);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(715, 2);
+            flowLayoutPanel1.TabIndex = 11;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.ErrorImage = null;
+            pictureBox2.Image = Properties.Resources.annika1707_cookies_5809181;
+            pictureBox2.InitialImage = (Image)resources.GetObject("pictureBox2.InitialImage");
+            pictureBox2.Location = new Point(39, 144);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(396, 262);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 22;
+            pictureBox2.TabStop = false;
             // 
             // AdminLoginForm
             // 
             AcceptButton = buttonSignIn;
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.White;
+            BackColor = Color.AntiqueWhite;
             ClientSize = new Size(800, 499);
+            Controls.Add(pictureBox2);
+            Controls.Add(flowLayoutPanel1);
             Controls.Add(buttonSignIn);
             Controls.Add(textBoxPassword);
             Controls.Add(textBoxUsername);
             Controls.Add(label6);
             Controls.Add(label5);
             Controls.Add(label4);
-            Controls.Add(panel1);
-            Controls.Add(flowLayoutPanel1);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(pictureBox1);
             Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ForeColor = Color.FromArgb(128, 64, 0);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             Name = "AdminLoginForm";
@@ -174,6 +187,7 @@
             Text = "Fountain City Bakery - Admin Login";
             Load += AdminLoginForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -184,13 +198,13 @@
         private Label label1;
         private Label label2;
         private Label label3;
-        private FlowLayoutPanel flowLayoutPanel1;
-        private Panel panel1;
         private Label label4;
         private Label label5;
         private Label label6;
         private TextBox textBoxUsername;
         private TextBox textBoxPassword;
         private Button buttonSignIn;
+        private FlowLayoutPanel flowLayoutPanel1;
+        private PictureBox pictureBox2;
     }
 }
