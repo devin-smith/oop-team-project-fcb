@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace OliveBranchBakes.Models
+namespace FountainCityBakery.Models
 {
     // Represents the data saved to our JSON file.
     public class BakeryData

@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using OliveBranchBakes.Models;
+using FountainCityBakery.Models;
 
-namespace OliveBranchBakes.Services
+namespace FountainCityBakery.Services
 {
     public static class CustomerSession
     {

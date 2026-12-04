@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace OliveBranchBakes.Forms
+namespace OliveBranchBakes.Branches.HeritagePark.Forms
 {
     public partial class AdminConsoleForm : BaseForm
     {
