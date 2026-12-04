@@ -1,7 +1,7 @@
-using OliveBranchBakes.Forms;
-using OliveBranchBakes.Services;
+using FountainCityBakery.Forms;
+using FountainCityBakery.Services;
 
-namespace OliveBranchBakes;
+namespace FountainCityBakery;
 
 internal static class Program
 {
