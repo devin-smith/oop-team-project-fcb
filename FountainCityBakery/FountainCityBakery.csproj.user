@@ -4,6 +4,24 @@
     <Compile Update="branches\cottongin\AdminConsoleForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="branches\heritagepark\Forms\AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\Forms\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\Forms\CustomerAccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\Forms\CustomerOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\Forms\OrderSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\Forms\WelcomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
