@@ -18,3 +18,8 @@ TestResults/
 /FountainCityBakery/obj/
 /FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.AssemblyInfoInputs.cache
 /FountainCityBakery/obj/Debug/net9.0-windows/FountainCityBakery.AssemblyInfo.cs
+/FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.AssemblyInfo.cs
+/FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.AssemblyInfoInputs.cache
+/FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.GeneratedMSBuildEditorConfig.editorconfig
+/FountainCityBakery/obj/Release/net9.0-windows/FountainCityBakery.GlobalUsings.g.cs
+/.gitignore
