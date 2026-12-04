@@ -51,6 +51,7 @@
             this.btnCootersPond.TabIndex = 1;
             this.btnCootersPond.Text = "Cooters Pond";
             this.btnCootersPond.UseVisualStyleBackColor = false;
+            this.btnCootersPond.Click += new System.EventHandler(this.btnCootersPond_Click);
             // 
             // btnSweetLake
             // 
@@ -63,6 +64,7 @@
             this.btnSweetLake.TabIndex = 2;
             this.btnSweetLake.Text = "Sweet Lake";
             this.btnSweetLake.UseVisualStyleBackColor = false;
+            this.btnSweetLake.Click += new System.EventHandler(this.btnSweetLake_Click);
             // 
             // btnRiversTrail
             // 
@@ -75,6 +77,7 @@
             this.btnRiversTrail.TabIndex = 3;
             this.btnRiversTrail.Text = "River\'s Trail";
             this.btnRiversTrail.UseVisualStyleBackColor = false;
+            this.btnRiversTrail.Click += new System.EventHandler(this.btnRiversTrail_Click);
             // 
             // btnHeritagePark
             // 
@@ -87,6 +90,7 @@
             this.btnHeritagePark.TabIndex = 4;
             this.btnHeritagePark.Text = "Heritage Park";
             this.btnHeritagePark.UseVisualStyleBackColor = false;
+            this.btnHeritagePark.Click += new System.EventHandler(this.btnHeritagePark_Click);
             // 
             // btnCaptialHill
             // 
@@ -99,6 +103,7 @@
             this.btnCaptialHill.TabIndex = 5;
             this.btnCaptialHill.Text = "Capital Hill";
             this.btnCaptialHill.UseVisualStyleBackColor = false;
+            this.btnCaptialHill.Click += new System.EventHandler(this.btnCaptialHill_Click);
             // 
             // btnCottonGin
             // 
@@ -111,6 +116,7 @@
             this.btnCottonGin.TabIndex = 6;
             this.btnCottonGin.Text = "Cotton Gin";
             this.btnCottonGin.UseVisualStyleBackColor = false;
+            this.btnCottonGin.Click += new System.EventHandler(this.btnCottonGin_Click);
             // 
             // pictureBox1
             // 
