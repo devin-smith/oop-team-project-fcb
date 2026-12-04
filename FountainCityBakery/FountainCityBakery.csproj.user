@@ -4,6 +4,33 @@
     <Compile Update="branches\cottongin\AdminConsoleForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="branches\heritagepark\AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\heritagepark\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Forms\AdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Forms\CustomerAccountCreation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Forms\CustomerLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Forms\OrderSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Services\AdminTerminalAccess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Services\CustomerOrderingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\RiversTrail\The-Olive-Branch-Bakery\TheOliveBranchBakery\Services\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
