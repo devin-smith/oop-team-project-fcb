@@ -10,7 +10,22 @@
     <Compile Update="branches\heritagepark\BaseForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="branches\SweetLake\AdminLoginForm.cs">
+    <Compile Update="branches\SweetLake\Forms\AdminConsoleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\SweetLake\Forms\AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\SweetLake\Forms\CustomerLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\SweetLake\Forms\CustomerOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\SweetLake\Forms\OrderSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="branches\SweetLake\WelcomeForm.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Form1.cs">

@@ -8,4 +8,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="branches\SweetLake\Assets\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="branches\SweetLake\SweetLakeBakeryChalchi.csproj" />
+  </ItemGroup>
+
 </Project>
