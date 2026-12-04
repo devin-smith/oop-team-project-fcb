@@ -13,6 +13,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="branches\CapitalHill\OliveBranchBakes - Fisher(Real).csproj" />
+    <None Include="branches\CapitalHill\OliveBranchBakes - Fisher(Real).csproj.user" />
     <None Include="branches\SweetLake\SweetLakeBakeryChalchi.csproj" />
   </ItemGroup>
 
