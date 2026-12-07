@@ -1,0 +1,9 @@
+Start From the Welcome Form 
+
+Go Either Admin Login, Customer Ordering Form, or Customer Login/ Account Creation
+
+If Admin Login-> Admin Terminal
+
+If Customer Ordering Form -> Order Summary Form
+
+If Customer Login/Account Creation -> Customer Ordering Form 

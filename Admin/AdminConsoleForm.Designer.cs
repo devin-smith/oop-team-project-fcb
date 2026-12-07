@@ -167,6 +167,7 @@
             buttonRiversTrail.TabIndex = 16;
             buttonRiversTrail.Text = "Rivers Trail";
             buttonRiversTrail.UseVisualStyleBackColor = true;
+            buttonRiversTrail.Click += buttonRiversTrail_Click;
             // 
             // buttonSwetLake
             // 
