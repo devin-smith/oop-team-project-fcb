@@ -157,6 +157,7 @@
             buttonHeritagePark.TabIndex = 15;
             buttonHeritagePark.Text = "Heritage Park";
             buttonHeritagePark.UseVisualStyleBackColor = true;
+            buttonHeritagePark.Click += buttonHeritagePark_Click_1;
             // 
             // buttonRiversTrail
             // 
