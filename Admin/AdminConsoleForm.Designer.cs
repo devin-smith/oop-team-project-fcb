@@ -147,6 +147,7 @@
             buttonCottonGin.TabIndex = 14;
             buttonCottonGin.Text = "Cotton Gin";
             buttonCottonGin.UseVisualStyleBackColor = true;
+            buttonCottonGin.Click += buttonCottonGin_Click;
             // 
             // buttonHeritagePark
             // 
@@ -157,7 +158,7 @@
             buttonHeritagePark.TabIndex = 15;
             buttonHeritagePark.Text = "Heritage Park";
             buttonHeritagePark.UseVisualStyleBackColor = true;
-            buttonHeritagePark.Click += buttonHeritagePark_Click_1;
+            buttonHeritagePark.Click += buttonHeritagePark_Click;
             // 
             // buttonRiversTrail
             // 

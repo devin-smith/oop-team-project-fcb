@@ -121,5 +121,10 @@ namespace FountainCityBakery.Admin
         {
 
         }
+
+        private void buttonCottonGin_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
