@@ -89,5 +89,15 @@ namespace FountainCityBakery.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2026_12_07_220730 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2026-12-07 220730", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

@@ -161,6 +161,7 @@
             // buttonRiversTrail
             // 
             buttonRiversTrail.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            buttonRiversTrail.Image = Properties.Resources.Screenshot_2026_12_07_220730;
             buttonRiversTrail.Location = new Point(453, 254);
             buttonRiversTrail.Name = "buttonRiversTrail";
             buttonRiversTrail.Size = new Size(300, 34);
