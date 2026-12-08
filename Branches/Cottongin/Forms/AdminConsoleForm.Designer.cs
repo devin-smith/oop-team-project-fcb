@@ -181,7 +181,7 @@ partial class AdminConsoleForm
             tabProducts.Location = new Point(8, 54);
             tabProducts.Name = "tabProducts";
             tabProducts.Padding = new Padding(12);
-            tabProducts.Size = new Size(136, 18);
+            tabProducts.Size = new Size(1043, 532);
             tabProducts.TabIndex = 1;
             tabProducts.Text = "Products";
             // 
@@ -198,7 +198,7 @@ partial class AdminConsoleForm
             lvProducts.Location = new Point(12, 12);
             lvProducts.MultiSelect = false;
             lvProducts.Name = "lvProducts";
-            lvProducts.Size = new Size(112, 0);
+            lvProducts.Size = new Size(1019, 452);
             lvProducts.TabIndex = 0;
             lvProducts.UseCompatibleStateImageBehavior = false;
             lvProducts.View = View.Details;
@@ -227,9 +227,9 @@ partial class AdminConsoleForm
             btnToggle.FlatStyle = FlatStyle.Flat;
             btnToggle.Font = new Font("Segoe UI Semibold", 13F);
             btnToggle.ForeColor = Color.FromArgb(94, 64, 43);
-            btnToggle.Location = new Point(12, -50);
+            btnToggle.Location = new Point(12, 464);
             btnToggle.Name = "btnToggle";
-            btnToggle.Size = new Size(112, 56);
+            btnToggle.Size = new Size(1019, 56);
             btnToggle.TabIndex = 1;
             btnToggle.Text = "Mark Available / Unavailable";
             btnToggle.UseVisualStyleBackColor = false;
@@ -242,7 +242,7 @@ partial class AdminConsoleForm
             tabCustomers.Location = new Point(8, 54);
             tabCustomers.Name = "tabCustomers";
             tabCustomers.Padding = new Padding(12);
-            tabCustomers.Size = new Size(136, 18);
+            tabCustomers.Size = new Size(1043, 532);
             tabCustomers.TabIndex = 2;
             tabCustomers.Text = "Customers";
             // 
@@ -259,7 +259,7 @@ partial class AdminConsoleForm
             lvCustomers.Location = new Point(12, 12);
             lvCustomers.MultiSelect = false;
             lvCustomers.Name = "lvCustomers";
-            lvCustomers.Size = new Size(112, 0);
+            lvCustomers.Size = new Size(1019, 508);
             lvCustomers.TabIndex = 0;
             lvCustomers.UseCompatibleStateImageBehavior = false;
             lvCustomers.View = View.Details;
@@ -312,7 +312,7 @@ partial class AdminConsoleForm
             // 
             // pnlBanner
             // 
-            pnlBanner.BackColor = Color.FromArgb(90, 108, 46);
+            pnlBanner.BackColor = Color.FromArgb(46, 111, 158);
             pnlBanner.Controls.Add(lblBannerTitle);
             pnlBanner.Controls.Add(lblBannerSubtitle);
             pnlBanner.Controls.Add(pnlBannerStripe);
@@ -338,7 +338,7 @@ partial class AdminConsoleForm
             lblBannerSubtitle.AutoSize = true;
             lblBannerSubtitle.Font = new Font("Segoe UI", 12F);
             lblBannerSubtitle.ForeColor = Color.FromArgb(250, 245, 233);
-            lblBannerSubtitle.Location = new Point(28, 58);
+            lblBannerSubtitle.Location = new Point(32, 52);
             lblBannerSubtitle.Name = "lblBannerSubtitle";
             lblBannerSubtitle.Size = new Size(672, 45);
             lblBannerSubtitle.TabIndex = 1;
@@ -355,7 +355,7 @@ partial class AdminConsoleForm
             // 
             // AdminConsoleForm
             // 
-            AutoScaleDimensions = new SizeF(192F, 192F);
+            AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.FromArgb(250, 245, 233);
             ClientSize = new Size(1107, 798);
