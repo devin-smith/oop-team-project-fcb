@@ -18,6 +18,7 @@ namespace FountainCityBakery.Admin
 
             // Apply centralized theme
             AdminTheme.Apply(this);
+            AdminTheme.ApplyExitButton(buttonExit);
 
             // Window title
             Text = AdminTheme.CompanyName + " - " + AdminTheme.ConsoleTitle;

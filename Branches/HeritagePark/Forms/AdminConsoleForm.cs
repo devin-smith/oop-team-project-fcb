@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FountainCityBakery.Classes;
 
 namespace FountainCityBakery.Branches.HeritagePark.Forms
 {
@@ -15,6 +16,9 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         public AdminConsoleForm()
         {
             InitializeComponent();
+
+            AdminTheme.Apply(this);
+
         }
     }
 }
