@@ -1,0 +1,30 @@
+[
+  {
+    "OrderId": "d924d4f7-039d-4fd5-b07a-8f4d4835c75c",
+    "CustomerName": "",
+    "CustomerEmail": "",
+    "OrderDate": "2026-12-07T17:15:58.3338583-06:00",
+    "OrderItems": [
+      {
+        "Item": {
+          "Id": "B001",
+          "Name": "Chocolate Chip Cookie",
+          "Price": 1.99,
+          "Description": "A classic chocolate chip cookie made with real butter and chocolate chips.",
+          "Category": "Cookies",
+          "SeasonStartMonth": 0,
+          "SeasonStartDay": 0,
+          "SeasonEndMonth": 0,
+          "SeasonEndDay": 0,
+          "ImageFileName": "ChocolateChipCookie.jpg",
+          "IsSeasonal": false
+        },
+        "Quantity": 26,
+        "LineTotal": 51.74
+      }
+    ],
+    "Subtotal": 51.74,
+    "Discount": 2.5870,
+    "FinalTotal": 49.1530
+  }
+]
