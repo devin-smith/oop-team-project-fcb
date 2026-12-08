@@ -44,9 +44,9 @@
             labelTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelTitle.Location = new Point(266, 54);
             labelTitle.Name = "labelTitle";
-            labelTitle.Size = new Size(277, 37);
+            labelTitle.Size = new Size(273, 37);
             labelTitle.TabIndex = 0;
-            labelTitle.Text = "Administrator Login";
+            labelTitle.Text = "Heritage Park Login";
             // 
             // labelDescription
             // 
@@ -68,18 +68,21 @@
             // 
             // textUsername
             // 
+            textUsername.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textUsername.Location = new Point(248, 189);
             textUsername.Name = "textUsername";
-            textUsername.Size = new Size(300, 27);
+            textUsername.Size = new Size(300, 33);
             textUsername.TabIndex = 0;
             // 
             // textPassword
             // 
+            textPassword.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             textPassword.Location = new Point(250, 278);
             textPassword.Name = "textPassword";
-            textPassword.Size = new Size(300, 27);
+            textPassword.Size = new Size(300, 33);
             textPassword.TabIndex = 1;
             textPassword.UseSystemPasswordChar = true;
+            textPassword.TextChanged += textPassword_TextChanged;
             // 
             // labelPassword
             // 
@@ -97,25 +100,25 @@
             buttonLogin.FlatStyle = FlatStyle.Flat;
             buttonLogin.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             buttonLogin.ForeColor = Color.White;
-            buttonLogin.Location = new Point(293, 396);
+            buttonLogin.Location = new Point(100, 396);
             buttonLogin.Name = "buttonLogin";
-            buttonLogin.Size = new Size(237, 42);
+            buttonLogin.Size = new Size(600, 42);
             buttonLogin.TabIndex = 2;
-            buttonLogin.Text = "Login";
+            buttonLogin.Text = "LOGIN";
             buttonLogin.UseVisualStyleBackColor = false;
             // 
             // buttonPreviousConsole
             // 
-            buttonPreviousConsole.BackColor = Color.FromArgb(213, 166, 73);
+            buttonPreviousConsole.BackColor = Color.FromArgb(192, 0, 0);
             buttonPreviousConsole.Enabled = false;
             buttonPreviousConsole.FlatStyle = FlatStyle.Flat;
             buttonPreviousConsole.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            buttonPreviousConsole.ForeColor = Color.FromArgb(89, 62, 44);
-            buttonPreviousConsole.Location = new Point(293, 444);
+            buttonPreviousConsole.ForeColor = Color.White;
+            buttonPreviousConsole.Location = new Point(100, 444);
             buttonPreviousConsole.Name = "buttonPreviousConsole";
-            buttonPreviousConsole.Size = new Size(237, 42);
+            buttonPreviousConsole.Size = new Size(600, 42);
             buttonPreviousConsole.TabIndex = 5;
-            buttonPreviousConsole.Text = "Preview Admin Console";
+            buttonPreviousConsole.Text = "BACK TO CONSOLE";
             buttonPreviousConsole.UseVisualStyleBackColor = false;
             buttonPreviousConsole.Click += buttonPreviousConsole_Click;
             // 
