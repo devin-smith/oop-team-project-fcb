@@ -1,13 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using FountainCityBakery.Classes;
+﻿using FountainCityBakery.Classes;
 
 namespace FountainCityBakery.Admin
 {
@@ -19,8 +10,8 @@ namespace FountainCityBakery.Admin
 
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
-            buttonCottonGin.Enabled = true;
-            buttonRiversTrail.Enabled = false;
+            buttonCottonGin.Enabled = false;
+            buttonRiversTrail.Enabled = true;
             buttonSwetLake.Enabled = false;
             buttonCaptialHill.Enabled = false;
             buttonCootersPond.Enabled = false;
@@ -117,13 +108,13 @@ namespace FountainCityBakery.Admin
 
         }
 
-        private void buttonCottonGin_Click(object sender, EventArgs e)
+        private void buttonRiversTrail_Click(object sender, EventArgs e)
         {
             Hide();
 
             try
             {
-                using (var branch = new Branches.Cottongin.Forms.AdminLoginForm())
+                using (var branch = new Branches.RiversTrail.AdminLogin())
                 {
                     branch.ShowDialog();
                 }
@@ -133,7 +124,8 @@ namespace FountainCityBakery.Admin
                 Show();
             }
         }
-        private void buttonHeritagePark_Click_1(object sender, EventArgs e)
+
+        private void AdminConsoleForm_Load(object sender, EventArgs e)
         {
 
         }
