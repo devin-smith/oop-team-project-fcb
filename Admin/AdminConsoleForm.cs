@@ -21,7 +21,7 @@ namespace FountainCityBakery.Admin
             buttonHeritagePark.Enabled = true;
             buttonCottonGin.Enabled = false;
 
-            buttonRiversTrail.Enabled = true;
+            buttonRiversTrail.Enabled = false;
             buttonSwetLake.Enabled = true;
 
             buttonCaptialHill.Enabled = false;
@@ -153,5 +153,9 @@ namespace FountainCityBakery.Admin
             }
         }
 
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

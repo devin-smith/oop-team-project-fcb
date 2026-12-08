@@ -28,199 +28,210 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.Btnviewdetails = new System.Windows.Forms.Button();
-            this.BtnLogout = new System.Windows.Forms.Button();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.dgvOrderItems = new System.Windows.Forms.DataGridView();
-            this.Order = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Customer = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvOrderItems)).BeginInit();
-            this.SuspendLayout();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            button1 = new Button();
+            Btnviewdetails = new Button();
+            BtnLogout = new Button();
+            label5 = new Label();
+            label6 = new Label();
+            label7 = new Label();
+            label8 = new Label();
+            dgvOrderItems = new DataGridView();
+            Order = new DataGridViewTextBoxColumn();
+            Customer = new DataGridViewTextBoxColumn();
+            Status = new DataGridViewTextBoxColumn();
+            ((System.ComponentModel.ISupportInitialize)dgvOrderItems).BeginInit();
+            SuspendLayout();
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label1.Location = new System.Drawing.Point(117, 63);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(224, 24);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "   Administrator Console   ";
+            label1.AutoSize = true;
+            label1.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(107, 79, 58);
+            label1.Location = new Point(136, 73);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(224, 24);
+            label1.TabIndex = 0;
+            label1.Text = "   Administrator Console   ";
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label2.Location = new System.Drawing.Point(76, 135);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(48, 16);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Orders";
+            label2.AutoSize = true;
+            label2.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.FromArgb(107, 79, 58);
+            label2.Location = new Point(89, 156);
+            label2.Margin = new Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(48, 16);
+            label2.TabIndex = 1;
+            label2.Text = "Orders";
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label3.Location = new System.Drawing.Point(57, 350);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(135, 16);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Customer  Information";
+            label3.AutoSize = true;
+            label3.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.FromArgb(107, 79, 58);
+            label3.Location = new Point(66, 404);
+            label3.Margin = new Padding(4, 0, 4, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(135, 16);
+            label3.TabIndex = 2;
+            label3.Text = "Customer  Information";
             // 
             // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label4.Location = new System.Drawing.Point(57, 410);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(117, 16);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "Allergy Information";
+            label4.AutoSize = true;
+            label4.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.FromArgb(107, 79, 58);
+            label4.Location = new Point(66, 473);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(117, 16);
+            label4.TabIndex = 3;
+            label4.Text = "Allergy Information";
             // 
             // button1
             // 
-            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(143)))), ((int)(((byte)(188)))), ((int)(((byte)(143)))));
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.button1.Location = new System.Drawing.Point(60, 369);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(114, 38);
-            this.button1.TabIndex = 4;
-            this.button1.Text = "View Customer";
-            this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            button1.BackColor = Color.FromArgb(143, 188, 143);
+            button1.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.FromArgb(107, 79, 58);
+            button1.Location = new Point(70, 426);
+            button1.Margin = new Padding(4, 3, 4, 3);
+            button1.Name = "button1";
+            button1.Size = new Size(133, 44);
+            button1.TabIndex = 4;
+            button1.Text = "View Customer";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
             // 
             // Btnviewdetails
             // 
-            this.Btnviewdetails.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(143)))), ((int)(((byte)(188)))), ((int)(((byte)(143)))));
-            this.Btnviewdetails.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Btnviewdetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.Btnviewdetails.Location = new System.Drawing.Point(60, 429);
-            this.Btnviewdetails.Name = "Btnviewdetails";
-            this.Btnviewdetails.Size = new System.Drawing.Size(114, 40);
-            this.Btnviewdetails.TabIndex = 5;
-            this.Btnviewdetails.Text = "View Allergy Details";
-            this.Btnviewdetails.UseVisualStyleBackColor = false;
+            Btnviewdetails.BackColor = Color.FromArgb(143, 188, 143);
+            Btnviewdetails.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Btnviewdetails.ForeColor = Color.FromArgb(107, 79, 58);
+            Btnviewdetails.Location = new Point(70, 495);
+            Btnviewdetails.Margin = new Padding(4, 3, 4, 3);
+            Btnviewdetails.Name = "Btnviewdetails";
+            Btnviewdetails.Size = new Size(133, 46);
+            Btnviewdetails.TabIndex = 5;
+            Btnviewdetails.Text = "View Allergy Details";
+            Btnviewdetails.UseVisualStyleBackColor = false;
             // 
             // BtnLogout
             // 
-            this.BtnLogout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(143)))), ((int)(((byte)(188)))), ((int)(((byte)(143)))));
-            this.BtnLogout.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BtnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.BtnLogout.Location = new System.Drawing.Point(60, 472);
-            this.BtnLogout.Name = "BtnLogout";
-            this.BtnLogout.Size = new System.Drawing.Size(114, 39);
-            this.BtnLogout.TabIndex = 6;
-            this.BtnLogout.Text = "Logout";
-            this.BtnLogout.UseVisualStyleBackColor = false;
+            BtnLogout.BackColor = Color.FromArgb(143, 188, 143);
+            BtnLogout.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnLogout.ForeColor = Color.FromArgb(107, 79, 58);
+            BtnLogout.Location = new Point(70, 545);
+            BtnLogout.Margin = new Padding(4, 3, 4, 3);
+            BtnLogout.Name = "BtnLogout";
+            BtnLogout.Size = new Size(133, 45);
+            BtnLogout.TabIndex = 6;
+            BtnLogout.Text = "Logout";
+            BtnLogout.UseVisualStyleBackColor = false;
             // 
             // label5
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label5.Location = new System.Drawing.Point(118, 175);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(34, 16);
-            this.label5.TabIndex = 7;
-            this.label5.Text = "New";
+            label5.AutoSize = true;
+            label5.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.FromArgb(107, 79, 58);
+            label5.Location = new Point(138, 202);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(34, 16);
+            label5.TabIndex = 7;
+            label5.Text = "New";
             // 
             // label6
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label6.Location = new System.Drawing.Point(172, 175);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(75, 16);
-            this.label6.TabIndex = 8;
-            this.label6.Text = "In Progress";
+            label6.AutoSize = true;
+            label6.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(107, 79, 58);
+            label6.Location = new Point(201, 202);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(75, 16);
+            label6.TabIndex = 8;
+            label6.Text = "In Progress";
             // 
             // label7
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label7.Location = new System.Drawing.Point(263, 175);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(48, 16);
-            this.label7.TabIndex = 9;
-            this.label7.Text = "Ready";
+            label7.AutoSize = true;
+            label7.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.FromArgb(107, 79, 58);
+            label7.Location = new Point(307, 202);
+            label7.Margin = new Padding(4, 0, 4, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(48, 16);
+            label7.TabIndex = 9;
+            label7.Text = "Ready";
             // 
             // label8
             // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(79)))), ((int)(((byte)(58)))));
-            this.label8.Location = new System.Drawing.Point(326, 175);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(73, 16);
-            this.label8.TabIndex = 10;
-            this.label8.Text = "Completed";
+            label8.AutoSize = true;
+            label8.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.FromArgb(107, 79, 58);
+            label8.Location = new Point(380, 202);
+            label8.Margin = new Padding(4, 0, 4, 0);
+            label8.Name = "label8";
+            label8.Size = new Size(73, 16);
+            label8.TabIndex = 10;
+            label8.Text = "Completed";
             // 
             // dgvOrderItems
             // 
-            this.dgvOrderItems.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvOrderItems.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Order,
-            this.Customer,
-            this.Status});
-            this.dgvOrderItems.Location = new System.Drawing.Point(79, 223);
-            this.dgvOrderItems.Name = "dgvOrderItems";
-            this.dgvOrderItems.Size = new System.Drawing.Size(320, 62);
-            this.dgvOrderItems.TabIndex = 23;
+            dgvOrderItems.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvOrderItems.Columns.AddRange(new DataGridViewColumn[] { Order, Customer, Status });
+            dgvOrderItems.Location = new Point(92, 257);
+            dgvOrderItems.Margin = new Padding(4, 3, 4, 3);
+            dgvOrderItems.Name = "dgvOrderItems";
+            dgvOrderItems.Size = new Size(373, 72);
+            dgvOrderItems.TabIndex = 23;
             // 
             // Order
             // 
-            this.Order.HeaderText = "Order#";
-            this.Order.Name = "Order";
+            Order.HeaderText = "Order#";
+            Order.Name = "Order";
             // 
             // Customer
             // 
-            this.Customer.HeaderText = "Customer";
-            this.Customer.Name = "Customer";
+            Customer.HeaderText = "Customer";
+            Customer.Name = "Customer";
             // 
             // Status
             // 
-            this.Status.HeaderText = "Status";
-            this.Status.Name = "Status";
+            Status.HeaderText = "Status";
+            Status.Name = "Status";
             // 
             // AdminConsoleForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(248)))), ((int)(((byte)(231)))));
-            this.ClientSize = new System.Drawing.Size(472, 585);
-            this.Controls.Add(this.dgvOrderItems);
-            this.Controls.Add(this.label8);
-            this.Controls.Add(this.label7);
-            this.Controls.Add(this.label6);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.BtnLogout);
-            this.Controls.Add(this.Btnviewdetails);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
-            this.Name = "AdminConsoleForm";
-            this.Text = "AdminConsoleForm";
-            ((System.ComponentModel.ISupportInitialize)(this.dgvOrderItems)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(255, 248, 231);
+            ClientSize = new Size(551, 675);
+            Controls.Add(dgvOrderItems);
+            Controls.Add(label8);
+            Controls.Add(label7);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(BtnLogout);
+            Controls.Add(Btnviewdetails);
+            Controls.Add(button1);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "AdminConsoleForm";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "AdminConsoleForm";
+            ((System.ComponentModel.ISupportInitialize)dgvOrderItems).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 
