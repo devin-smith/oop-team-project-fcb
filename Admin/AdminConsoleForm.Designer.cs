@@ -45,6 +45,12 @@
             buttonCaptialHill = new Button();
             buttonCootersPond = new Button();
             pictureBox2 = new PictureBox();
+            label4 = new Label();
+            label5 = new Label();
+            label7 = new Label();
+            label8 = new Label();
+            label9 = new Label();
+            label10 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
@@ -122,7 +128,7 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label6.Location = new Point(453, 146);
+            label6.Location = new Point(441, 158);
             label6.Name = "label6";
             label6.Size = new Size(316, 51);
             label6.TabIndex = 12;
@@ -141,65 +147,66 @@
             // buttonCottonGin
             // 
             buttonCottonGin.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonCottonGin.Location = new Point(453, 174);
+            buttonCottonGin.Image = (Image)resources.GetObject("buttonCottonGin.Image");
+            buttonCottonGin.Location = new Point(551, 206);
             buttonCottonGin.Name = "buttonCottonGin";
-            buttonCottonGin.Size = new Size(300, 34);
+            buttonCottonGin.Size = new Size(70, 70);
             buttonCottonGin.TabIndex = 14;
-            buttonCottonGin.Text = "Cotton Gin";
             buttonCottonGin.UseVisualStyleBackColor = true;
             buttonCottonGin.Click += buttonCottonGin_Click;
             // 
             // buttonHeritagePark
             // 
             buttonHeritagePark.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonHeritagePark.Location = new Point(453, 214);
+            buttonHeritagePark.Image = Properties.Resources.park;
+            buttonHeritagePark.Location = new Point(465, 206);
             buttonHeritagePark.Name = "buttonHeritagePark";
-            buttonHeritagePark.Size = new Size(300, 34);
+            buttonHeritagePark.Size = new Size(70, 70);
             buttonHeritagePark.TabIndex = 15;
-            buttonHeritagePark.Text = "Heritage Park";
             buttonHeritagePark.UseVisualStyleBackColor = true;
             buttonHeritagePark.Click += buttonHeritagePark_Click_1;
             // 
             // buttonRiversTrail
             // 
             buttonRiversTrail.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonRiversTrail.Location = new Point(453, 254);
+            buttonRiversTrail.Image = Properties.Resources.jungle;
+            buttonRiversTrail.Location = new Point(639, 206);
             buttonRiversTrail.Name = "buttonRiversTrail";
-            buttonRiversTrail.Size = new Size(300, 34);
+            buttonRiversTrail.Size = new Size(70, 70);
             buttonRiversTrail.TabIndex = 16;
-            buttonRiversTrail.Text = "Rivers Trail";
             buttonRiversTrail.UseVisualStyleBackColor = true;
             buttonRiversTrail.Click += buttonRiversTrail_Click;
             // 
             // buttonSwetLake
             // 
             buttonSwetLake.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonSwetLake.Location = new Point(453, 294);
+            buttonSwetLake.Image = Properties.Resources.lake;
+            buttonSwetLake.Location = new Point(465, 307);
             buttonSwetLake.Name = "buttonSwetLake";
-            buttonSwetLake.Size = new Size(300, 34);
+            buttonSwetLake.Size = new Size(70, 70);
             buttonSwetLake.TabIndex = 17;
-            buttonSwetLake.Text = "Sweet Lake";
             buttonSwetLake.UseVisualStyleBackColor = true;
+            buttonSwetLake.Click += buttonSwetLake_Click;
             // 
             // buttonCaptialHill
             // 
             buttonCaptialHill.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonCaptialHill.Location = new Point(453, 334);
+            buttonCaptialHill.Image = Properties.Resources.hills;
+            buttonCaptialHill.Location = new Point(639, 307);
             buttonCaptialHill.Name = "buttonCaptialHill";
-            buttonCaptialHill.Size = new Size(300, 34);
+            buttonCaptialHill.Size = new Size(70, 70);
             buttonCaptialHill.TabIndex = 18;
-            buttonCaptialHill.Text = "Capital Hill";
             buttonCaptialHill.UseVisualStyleBackColor = true;
             // 
             // buttonCootersPond
             // 
             buttonCootersPond.Enabled = false;
             buttonCootersPond.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonCootersPond.Location = new Point(453, 374);
+            buttonCootersPond.Image = Properties.Resources.pond;
+            buttonCootersPond.Location = new Point(551, 307);
             buttonCootersPond.Name = "buttonCootersPond";
-            buttonCootersPond.Size = new Size(300, 34);
+            buttonCootersPond.Size = new Size(70, 70);
             buttonCootersPond.TabIndex = 19;
-            buttonCootersPond.Text = "Cooters Pond";
             buttonCootersPond.UseVisualStyleBackColor = true;
             buttonCootersPond.Click += button1_Click;
             // 
@@ -215,11 +222,72 @@
             pictureBox2.TabIndex = 21;
             pictureBox2.TabStop = false;
             // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(465, 380);
+            label4.Name = "label4";
+            label4.Size = new Size(72, 17);
+            label4.TabIndex = 22;
+            label4.Text = "Sweet Lake";
+            label4.Click += label4_Click;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(544, 380);
+            label5.Name = "label5";
+            label5.Size = new Size(88, 17);
+            label5.TabIndex = 23;
+            label5.Text = "Cooters Pond";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Location = new Point(638, 380);
+            label7.Name = "label7";
+            label7.Size = new Size(70, 17);
+            label7.TabIndex = 24;
+            label7.Text = "Capital Hill";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Location = new Point(456, 279);
+            label8.Name = "label8";
+            label8.Size = new Size(87, 17);
+            label8.TabIndex = 25;
+            label8.Text = "Heritage Park";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Location = new Point(553, 279);
+            label9.Name = "label9";
+            label9.Size = new Size(70, 17);
+            label9.TabIndex = 26;
+            label9.Text = "Cotton Gin";
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Location = new Point(637, 279);
+            label10.Name = "label10";
+            label10.Size = new Size(71, 17);
+            label10.TabIndex = 27;
+            label10.Text = "Rivers Trail";
+            // 
             // AdminConsoleForm
             // 
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.AntiqueWhite;
+            Controls.Add(label10);
+            Controls.Add(label9);
+            Controls.Add(label8);
+            Controls.Add(label7);
+            Controls.Add(label5);
+            Controls.Add(label4);
             ClientSize = new Size(827, 511);
             Controls.Add(pictureBox2);
             Controls.Add(buttonCootersPond);
@@ -269,5 +337,11 @@
         private Button buttonCaptialHill;
         private Button buttonCootersPond;
         private PictureBox pictureBox2;
+        private Label label4;
+        private Label label5;
+        private Label label7;
+        private Label label8;
+        private Label label9;
+        private Label label10;
     }
 }
