@@ -21,9 +21,12 @@ namespace FountainCityBakery.Admin
             buttonSignIn.Enabled = true;
             textBoxPassword.UseSystemPasswordChar = true;
             AcceptButton = buttonSignIn;
+            labelError.Visible = false;
+            labelError.ForeColor = Color.DarkRed;
 
             // Apply centralized theme
             AdminTheme.Apply(this);
+            AdminTheme.ApplyExitButton(buttonExit);
 
             // Window title
             Text = AdminTheme.CompanyName + " - " + AdminTheme.LoginTitle;
@@ -62,19 +65,28 @@ namespace FountainCityBakery.Admin
             string username = textBoxUsername.Text.Trim();
             string password = textBoxPassword.Text;
 
-            if (username == "admin" && password == "admin123")
+            if (AuthService.ValidateAdmin(username, password))
             {
-                DialogResult = DialogResult.OK;
-                Close();
+                labelError.Visible = false;
+                textBoxPassword.Clear();
+
+                Hide();
+
+                using (AdminConsoleForm console = new AdminConsoleForm())
+                {
+                    console.ShowDialog();
+                }
+
+                textBoxUsername.Clear();
+                textBoxPassword.Clear();
+
+                Show();
+                textBoxUsername.Focus();
             }
             else
             {
-                MessageBox.Show(
-                    "Invalid username or password.",
-                    "Login Failed",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
+                labelError.Text = "Invalid username or password.";
+                labelError.Visible = true;
 
                 textBoxPassword.Clear();
                 textBoxPassword.Focus();
@@ -84,6 +96,11 @@ namespace FountainCityBakery.Admin
         private void label5_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void buttonExit_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }
