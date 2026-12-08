@@ -106,7 +106,7 @@
             buttonLogin.TabIndex = 2;
             buttonLogin.Text = "LOGIN";
             buttonLogin.UseVisualStyleBackColor = false;
-            buttonLogin.Click += buttonLogin_Click_1;
+            
             // 
             // buttonPreviousConsole
             // 
