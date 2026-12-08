@@ -122,7 +122,7 @@ namespace FountainCityBakery.Admin
 
             try
             {
-                using (var branch = new Branches.HeritagePark.Forms.AdminLoginForm())
+                using (var branch = new Branches.RiversTrail.AdminLogin())
                 {
                     branch.ShowDialog();
                 }
