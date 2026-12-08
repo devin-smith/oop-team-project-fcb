@@ -16,7 +16,8 @@ namespace FountainCityBakery.Classes
         private static readonly Dictionary<string, (string Username, string Password)>
             BranchCredentials = new()
         {
-            { "HeritagePark", ("heritageadmin", "heritageadmin123") }
+            { "HeritagePark", ("heritageadmin", "heritageadmin123") },
+            { "CootersPond", ("cootersadmin", "cooters123") }
         };
 
         // Validate main admin login

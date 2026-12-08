@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FountainCityBakery.Classes;
 
 
 namespace FountainCityBakery.Branches.HeritagePark.Forms
@@ -17,17 +18,30 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         {
             InitializeComponent();
 
+            // Apply centralized theme
+            AdminTheme.Apply(this);
+            AdminTheme.ApplyExitButton(buttonPreviousConsole);
+
             // Enable navigation buttons
             buttonLogin.Enabled = true;
             buttonPreviousConsole.Enabled = true;
 
             // Configure form
-            Text = "Heritage Park - Administrator Login";
-            buttonPreviousConsole.Text = "Back to Console";
+            Text = AdminTheme.CompanyName + " - Heritage Park Login";
+
+            buttonLogin.Text = AdminTheme.SignInText.ToUpper();
+            buttonPreviousConsole.Text = "BACK TO CONSOLE";
+
             AcceptButton = buttonLogin;
+            textPassword.UseSystemPasswordChar = true;
 
             // Register login event
+            buttonLogin.Click -= buttonLogin_Click;
             buttonLogin.Click += buttonLogin_Click;
+
+            // Register navigation event
+            buttonPreviousConsole.Click -= buttonPreviousConsole_Click;
+            buttonPreviousConsole.Click += buttonPreviousConsole_Click;
         }
 
         private void buttonLogin_Click(object sender, EventArgs e)
@@ -35,7 +49,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
             string username = textUsername.Text.Trim();
             string password = textPassword.Text;
 
-            if (username == "admin" && password == "admin123")
+            if (AuthService.ValidateBranch("HeritagePark", username, password))
             {
                 Hide();
 
@@ -64,5 +78,10 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         {
             Close();
         }
+
+        private void textPassword_TextChanged(object sender, EventArgs e)
+        {
+        }
+
     }
 }
