@@ -1,13 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using FountainCityBakery.Classes;
+﻿using FountainCityBakery.Classes;
 
 namespace FountainCityBakery.Admin
 {
@@ -122,7 +113,7 @@ namespace FountainCityBakery.Admin
 
             try
             {
-                using (var branch = new Branches.HeritagePark.Forms.AdminLoginForm())
+                using (var branch = new Branches.RiversTrail.AdminLogin())
                 {
                     branch.ShowDialog();
                 }
@@ -131,6 +122,11 @@ namespace FountainCityBakery.Admin
             {
                 Show();
             }
+        }
+
+        private void AdminConsoleForm_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
