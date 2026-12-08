@@ -56,6 +56,7 @@
             btnCustomerLogin.TabIndex = 1;
             btnCustomerLogin.Text = "Customer Login";
             btnCustomerLogin.UseVisualStyleBackColor = false;
+            btnCustomerLogin.Click += btnCustomerLogin_Click;
             // 
             // pictureBox1
             // 
@@ -76,6 +77,7 @@
             buttonCustomerOrders.TabIndex = 3;
             buttonCustomerOrders.Text = "Customer Orders";
             buttonCustomerOrders.UseVisualStyleBackColor = false;
+            buttonCustomerOrders.Click += buttonCustomerOrders_Click;
             // 
             // buttonUpdateStatus
             // 
@@ -86,6 +88,7 @@
             buttonUpdateStatus.TabIndex = 4;
             buttonUpdateStatus.Text = "Update Order Status";
             buttonUpdateStatus.UseVisualStyleBackColor = false;
+            buttonUpdateStatus.Click += buttonUpdateStatus_Click;
             // 
             // AdminTerminalAccess
             // 
@@ -102,6 +105,7 @@
             Margin = new Padding(5, 4, 5, 4);
             Name = "AdminTerminalAccess";
             Text = "AdminTerminalAccess";
+            Load += AdminTerminalAccess_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();

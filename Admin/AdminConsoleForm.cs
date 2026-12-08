@@ -123,5 +123,10 @@ namespace FountainCityBakery.Admin
                 Show();
             }
         }
+
+        private void AdminConsoleForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

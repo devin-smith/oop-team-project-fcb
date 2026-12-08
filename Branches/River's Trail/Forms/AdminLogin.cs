@@ -16,14 +16,15 @@ namespace FountainCityBakery.Branches.RiversTrail
         {
             InitializeComponent();
         }
-
+        //AdminTerminalAccess admin = new AdminTerminalAccess();
         private void button1_Click(object sender, EventArgs e)
         {
             if (textBox1.Text == "admin" && textBox3.Text == "admin123")
             {
                 DialogResult = DialogResult.OK;
-                AdminTerminalAccess adminTerminalAccess = new AdminTerminalAccess();
-                adminTerminalAccess.Show();
+                AdminTerminalAccess admin = new AdminTerminalAccess();
+                admin.ShowDialog();
+
                 Close();
             }
             else
