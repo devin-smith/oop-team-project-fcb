@@ -133,7 +133,7 @@
             buttonExit.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             buttonExit.Location = new Point(40, 423);
             buttonExit.Name = "buttonExit";
-            buttonExit.Size = new Size(714, 45);
+            buttonExit.Size = new Size(713, 45);
             buttonExit.TabIndex = 20;
             buttonExit.Text = "Exit";
             buttonExit.UseVisualStyleBackColor = true;
