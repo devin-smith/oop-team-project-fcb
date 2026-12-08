@@ -1,6 +1,6 @@
-using FountainCityBakery.Forms;
+using FountainCityBakery.Branches.Cottongin.Forms;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Moves between forms. The current form is hidden while the next one is open, and is shown again
@@ -17,8 +17,10 @@ public static class NavigationService
             if (!current.IsDisposed)
                 current.Show();
         };
-        current.Hide();
         next.Show();
+        current.Hide();
+        next.Activate();
+        next.BringToFront();
     }
 
     /// <summary>Closes every open form except the Welcome form, then shows the Welcome form.</summary>

@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// A month and day with no year, such as 10-01. Seasons repeat every year, so the menu data stores

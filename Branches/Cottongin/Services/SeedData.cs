@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Creates the sample data the first time the app runs: three customer accounts (password Bakery2026) and

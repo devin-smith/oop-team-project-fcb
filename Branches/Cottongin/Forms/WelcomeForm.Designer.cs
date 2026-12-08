@@ -1,6 +1,6 @@
 #nullable disable
 
-namespace FountainCityBakery.Forms
+namespace FountainCityBakery.Branches.Cottongin.Forms
 {
 
 partial class WelcomeForm

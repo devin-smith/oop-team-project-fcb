@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// One line in the cart: a product and how many. The price is copied from the product when the line is

@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// P5 Plan ahead. Orders placed at least 7 days before pickup get $0.50 off each pie and cake.

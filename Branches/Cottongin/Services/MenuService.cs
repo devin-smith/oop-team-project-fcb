@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Knows which products customers can see. It hides inactive products and seasonal products that are

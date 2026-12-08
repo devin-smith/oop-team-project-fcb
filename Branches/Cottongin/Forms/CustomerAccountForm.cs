@@ -1,7 +1,7 @@
-using FountainCityBakery.Models;
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Models;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Create an account, sign in or out, and see past orders. This form only collects what was typed and shows

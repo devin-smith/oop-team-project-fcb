@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>A menu category such as Breads or Pies. Two categories are equal when their names match (ignoring case).</summary>
 public class Category : IEquatable<Category>

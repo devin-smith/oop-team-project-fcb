@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Abstract base for the one operations rule a bakery variant uses. SchedulingService does the checks every

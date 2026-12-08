@@ -1,7 +1,7 @@
 using System.Security.Cryptography;
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Creates accounts, signs customers in and out, and stores passwords as salted hashes (never plain text).

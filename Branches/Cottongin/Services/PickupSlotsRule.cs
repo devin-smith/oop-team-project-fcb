@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// O3 Pickup slots. Closed Mondays. Sunday 7:00 a.m. to 1:00 p.m.; other days 7:00 a.m. to 5:30 p.m.

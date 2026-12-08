@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// The customer's shopping cart. It only holds lines and adds them up; the rules about what may be added

@@ -1,7 +1,7 @@
 using System.Text.Json;
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Reads Data/menu.json (copied next to the program). Season dates and prices live in that file, not in code.

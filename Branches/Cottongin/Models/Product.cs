@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// Anything the bakery sells (the "menu item"). This is an abstract class: you can never create a plain

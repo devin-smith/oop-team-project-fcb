@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// All cart decisions live here: what may be added, how quantities change, and what is dropped when the

@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// One line of a placed order. The product name, category and price are COPIED in when the order is placed,

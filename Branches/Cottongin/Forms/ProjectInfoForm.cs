@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Project information form: project name, student name, phase, class, today's date and a short description.

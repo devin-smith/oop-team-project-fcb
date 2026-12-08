@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Small helpers so lists look right on any screen scaling (100%, 125%, 150%...).

@@ -1,7 +1,7 @@
-using FountainCityBakery.Models;
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Models;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Baker console layout prototype using sample data only (the real data arrives in Phase 4).

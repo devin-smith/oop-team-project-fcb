@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// The result of pricing a cart or order. Values are NOT rounded until <see cref="Rounded"/> is called,

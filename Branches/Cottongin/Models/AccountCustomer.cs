@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// A customer who chose to create an account. Inherits name, phone and email from <see cref="Customer"/>

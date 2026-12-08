@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// The one place the forms ask for services. Program.cs calls <see cref="Initialize"/> once at startup, which
@@ -23,7 +23,14 @@ public static class AppServices
     public static string? StartupMessage { get; private set; }
 
     public static bool IsTestClock => Clock is FixedClock;
+    private static bool _started;
 
+/// <summary>Starts the services the first time any form needs them.</summary>
+     public static void EnsureInitialized()
+     {
+    if (_started) return;
+    Initialize();
+     }
     public static void Initialize()
     {
         var problems = new List<string>();
@@ -57,5 +64,7 @@ public static class AppServices
         SeedData.Ensure(Store, Accounts, Orders, Menu, Pricing);
 
         StartupMessage = problems.Count == 0 ? null : string.Join(" ", problems);
+
+        _started = true;
     }
 }

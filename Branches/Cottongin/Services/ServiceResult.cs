@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// What a service returns when a customer action might fail: whether it worked, plus a friendly

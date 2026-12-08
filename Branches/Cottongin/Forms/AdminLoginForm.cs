@@ -1,6 +1,6 @@
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Baker (administrator) login prototype. Real authentication arrives in Phase 4 (see AdminAuthService).
@@ -11,6 +11,9 @@ public partial class AdminLoginForm : Form
     public AdminLoginForm()
     {
         InitializeComponent();
+        
+        if (UiScale.IsDesigning) return;   // keep the Visual Studio Designer working
+    AppServices.EnsureInitialized();
     }
 
     private void btnLogin_Click(object? sender, EventArgs e)

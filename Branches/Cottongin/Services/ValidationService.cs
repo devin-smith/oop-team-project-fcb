@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Field-by-field input checks with friendly, plain-language messages. Every service that accepts typed

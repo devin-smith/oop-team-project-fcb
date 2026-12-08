@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>Money helpers. All money in this app is decimal, never float or double.</summary>
 public static class Money

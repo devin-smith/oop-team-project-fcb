@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// The date and time a customer will collect an order. Seconds are dropped, so a time such as 2:00 PM

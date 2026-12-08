@@ -1,7 +1,7 @@
-using FountainCityBakery.Models;
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Models;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Customer ordering form: browse categories, see only what is available on the chosen pickup date,

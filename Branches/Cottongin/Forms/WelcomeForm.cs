@@ -1,6 +1,6 @@
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Home screen: guest order, sign in, create account, and the Administrator button (Phase 4).

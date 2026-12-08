@@ -1,7 +1,7 @@
 using System.Security.Cryptography;
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// Checks the baker's username and password for the admin console. The password is never stored: settings.json

@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// One placed order. It holds order lines (<see cref="OrderItem"/>) and the money figures calculated by

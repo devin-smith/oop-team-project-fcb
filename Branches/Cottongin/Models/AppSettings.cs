@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Models;
+namespace FountainCityBakery.Branches.Cottongin.Models;
 
 /// <summary>
 /// Tax, pricing, and operations settings loaded from Data/settings.json. Keeping them in data means the

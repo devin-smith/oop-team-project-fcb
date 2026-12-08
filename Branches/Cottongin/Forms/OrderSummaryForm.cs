@@ -1,7 +1,7 @@
-using FountainCityBakery.Models;
-using FountainCityBakery.Services;
+using FountainCityBakery.Branches.Cottongin.Models;
+using FountainCityBakery.Branches.Cottongin.Services;
 
-namespace FountainCityBakery.Forms;
+namespace FountainCityBakery.Branches.Cottongin.Forms;
 
 /// <summary>
 /// Order summary: shows the lines, discount, fees, tax and total, lets the customer pick a pickup time and

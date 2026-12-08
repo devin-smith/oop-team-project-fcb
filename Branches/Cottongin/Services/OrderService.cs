@@ -1,6 +1,6 @@
-using FountainCityBakery.Models;
+using FountainCityBakery.Branches.Cottongin.Models;
 
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>What happens when someone tries to place an order: it worked (with the saved order) or here is why not.</summary>
 public record PlaceOrderResult(bool Success, string Message, Order? Order);

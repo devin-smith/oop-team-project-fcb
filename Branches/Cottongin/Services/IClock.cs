@@ -1,4 +1,4 @@
-namespace FountainCityBakery.Services;
+namespace FountainCityBakery.Branches.Cottongin.Services;
 
 /// <summary>
 /// "What time is it?" as an interface. Services ask the clock instead of calling DateTime.Now directly,
