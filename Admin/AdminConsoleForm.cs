@@ -20,13 +20,10 @@ namespace FountainCityBakery.Admin
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
             buttonCottonGin.Enabled = false;
-<<<<<<< Updated upstream
-            buttonRiversTrail.Enabled = false;
-            buttonSwetLake.Enabled = false;
-=======
+
             buttonRiversTrail.Enabled = true;
             buttonSwetLake.Enabled = true;
->>>>>>> Stashed changes
+
             buttonCaptialHill.Enabled = false;
             buttonCootersPond.Enabled = false;
 
@@ -121,8 +118,6 @@ namespace FountainCityBakery.Admin
         {
 
         }
-<<<<<<< Updated upstream
-=======
 
         private void buttonRiversTrail_Click(object sender, EventArgs e)
         {
@@ -157,6 +152,6 @@ namespace FountainCityBakery.Admin
                 Show();
             }
         }
->>>>>>> Stashed changes
+
     }
 }
