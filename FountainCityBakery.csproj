@@ -28,4 +28,19 @@
     </EmbeddedResource>
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Branches\Cottongin\Data\settings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+	<ItemGroup>
+		<None Update="Branches\Cottongin\Data\settings.json">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<TargetPath>Data\settings.json</TargetPath>
+		</None>
+		<None Update="Branches\Cottongin\Data\menu.json">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<TargetPath>Data\menu.json</TargetPath>
+		</None>
+	</ItemGroup>
 </Project>

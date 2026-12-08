@@ -1,0 +1,32 @@
+{
+  "taxRate": 0.085,
+  "pricing": {
+    "planAheadDays": 7,
+    "planAheadDiscountPerItem": 0.50,
+    "planAheadCategories": [ "Pies", "Cakes" ],
+    "rushFeeUnderHours": 48,
+    "rushFee": 5.00
+  },
+  "scheduling": {
+    "closedDays": [ "Monday" ],
+    "weekdayOpen": "07:00",
+    "weekdayClose": "17:30",
+    "sundayOpen": "07:00",
+    "sundayClose": "13:00",
+    "slotMinutes": 30,
+    "maxOrdersPerSlot": 4,
+    "minLeadHours": 24,
+    "maxAdvanceDays": 30,
+    "blockedMonthDays": [ "12-25" ],
+    "blockThanksgiving": true
+  },
+  "admin": {
+    "username": "CoopOsb",
+    "passwordSalt": "K3qsBSmB13SsLxJdTkNsdA==",
+    "passwordHash": "SKaDMACSoqYbhn6sOR5yw3beKuZJ9vyKbHWr5wD7lew="
+  },
+  "testClock": {
+    "enabled": false,
+    "now": "2026-10-27T10:00:00"
+  }
+}
