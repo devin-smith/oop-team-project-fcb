@@ -1,0 +1,16 @@
+Start Work 10-25-36
+
+I started work on the project
+
+	My student ID number is 765763 so:
+7, King cake (serves 12) $32.00 Jan 6 to Mar 4
+6, O4 Custom cakes. Custom decorated cakes need   72 hours' notice and a message of 40 characters or fewer. The order records a 25% deposit due now and a balance due at pickup
+3:P2 Loyalty Signed-in customers with 3 or more previous orders in their order history get 10% off the subtotal. Guests never qualify.
+
+10-27
+
+I am nearly do I am happy with the changes in the future I plan to make the login system more functional and the datagridview summary more appealing
+
+11-11
+
+Not much added today I Just organizing code and thinking about the future

@@ -1,0 +1,27 @@
+{
+  "items": [
+    { "id": "sourdough-loaf", "name": "Sourdough loaf", "description": "Slow-risen sourdough with a crisp crust.", "category": "Breads", "price": 7.50 },
+    { "id": "honey-wheat-loaf", "name": "Honey wheat loaf", "description": "Soft sandwich bread sweetened with local honey.", "category": "Breads", "price": 6.75 },
+    { "id": "cinnamon-raisin-loaf", "name": "Cinnamon raisin loaf", "description": "Swirled with cinnamon sugar and plump raisins.", "category": "Breads", "price": 7.25 },
+    { "id": "pumpkin-swirl-loaf", "name": "Pumpkin swirl bread loaf", "description": "Spiced pumpkin bread with a cream cheese swirl. Fall favorite.", "category": "Breads", "price": 8.50, "seasonStart": "10-01", "seasonEnd": "11-30" },
+
+    { "id": "chocolate-chip-cookie", "name": "Chocolate chip cookie", "description": "Chewy, with big chocolate chunks.", "category": "Cookies", "price": 2.25 },
+    { "id": "oatmeal-raisin-cookie", "name": "Oatmeal raisin cookie", "description": "Old-fashioned and soft in the middle.", "category": "Cookies", "price": 2.25 },
+    { "id": "snickerdoodle-cookie", "name": "Snickerdoodle cookie", "description": "Rolled in cinnamon sugar.", "category": "Cookies", "price": 2.25 },
+
+    { "id": "blueberry-muffin", "name": "Blueberry muffin", "description": "Bursting with blueberries and a sugar-crunch top.", "category": "Muffins", "price": 3.00 },
+    { "id": "banana-nut-muffin", "name": "Banana nut muffin", "description": "Ripe banana with walnuts. Contains tree nuts.", "category": "Muffins", "price": 3.25 },
+
+    { "id": "cinnamon-roll", "name": "Cinnamon roll", "description": "Warm, gooey, and iced.", "category": "Pastries", "price": 3.75 },
+    { "id": "cheese-danish", "name": "Cheese danish", "description": "Flaky pastry with sweet cream cheese filling.", "category": "Pastries", "price": 3.75 },
+
+    { "id": "apple-pie-9", "name": "Apple pie 9 inch", "description": "Cinnamon apples under a buttery lattice crust.", "category": "Pies", "price": 22.00 },
+    { "id": "cherry-pie-9", "name": "Cherry pie 9 inch", "description": "Tart cherries in a flaky double crust.", "category": "Pies", "price": 23.00 },
+
+    { "id": "custom-decorated-cake", "name": "Custom decorated cake", "description": "Made to order for birthdays and celebrations.", "category": "Cakes", "price": 45.00 },
+    { "id": "carrot-cake-8", "name": "Carrot cake 8 inch", "description": "Cream cheese frosting. Contains tree nuts.", "category": "Cakes", "price": 38.00 },
+
+    { "id": "honey-butter-jar", "name": "Honey butter jar", "description": "Whipped butter with a touch of honey.", "category": "Extras", "price": 5.00 },
+    { "id": "strawberry-jam-jar", "name": "Strawberry jam jar", "description": "Small-batch jam, made in our kitchen.", "category": "Extras", "price": 6.00 }
+  ]
+}
