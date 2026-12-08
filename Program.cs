@@ -12,7 +12,7 @@ namespace FountainCityBakery
         {
             ApplicationConfiguration.Initialize();
            
-            Application.Run(new AdminConsoleForm());
+            
             Application.Run(new AdminLoginForm());
         }
     }

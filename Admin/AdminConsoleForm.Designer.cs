@@ -217,10 +217,10 @@
             // 
             // AdminConsoleForm
             // 
-            AutoScaleDimensions = new SizeF(14F, 36F);
-            AutoScaleMode = AutoScaleMode.Font;
+            AutoScaleDimensions = new SizeF(96F, 96F);
+            AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.AntiqueWhite;
-            ClientSize = new Size(800, 510);
+            ClientSize = new Size(827, 511);
             Controls.Add(pictureBox2);
             Controls.Add(buttonCootersPond);
             Controls.Add(buttonCaptialHill);
