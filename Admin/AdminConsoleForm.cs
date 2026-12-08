@@ -19,7 +19,7 @@ namespace FountainCityBakery.Admin
 
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
-            buttonCottonGin.Enabled = false;
+            buttonCottonGin.Enabled = true;
             buttonRiversTrail.Enabled = false;
             buttonSwetLake.Enabled = false;
             buttonCaptialHill.Enabled = false;
@@ -114,6 +114,23 @@ namespace FountainCityBakery.Admin
         private void button1_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void buttonCottonGin_Click(object sender, EventArgs e)
+        {
+            Hide();
+
+            try
+            {
+                using (var branch = new Branches.Cottongin.Forms.AdminLoginForm())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
         }
     }
 }
