@@ -177,6 +177,7 @@
             buttonSwetLake.TabIndex = 17;
             buttonSwetLake.Text = "Sweet Lake";
             buttonSwetLake.UseVisualStyleBackColor = true;
+            buttonSwetLake.Click += buttonSwetLake_Click;
             // 
             // buttonCaptialHill
             // 
