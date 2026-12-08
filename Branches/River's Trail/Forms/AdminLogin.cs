@@ -16,5 +16,20 @@ namespace FountainCityBakery.Branches.RiversTrail
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (textBox1.Text == "admin" && textBox2.Text == "admin123")
+            {
+                DialogResult = DialogResult.OK;
+                AdminTerminalAccess adminTerminalAccess = new AdminTerminalAccess();
+                adminTerminalAccess.Show();
+                Close();
+            }
+            else
+            {
+                MessageBox.Show("Invalid username or password.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
     }
 }
