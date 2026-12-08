@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SweetLakeBakeryChalchi.Services
+namespace FountainCityBakery.Branches.SweetLake.Services
 {
     public static class NavigationService
     {

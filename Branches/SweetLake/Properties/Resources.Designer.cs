@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SweetLakeBakeryChalchi.Properties
+namespace FountainCityBakery.Branches.SweetLake.Properties
 {
 
 

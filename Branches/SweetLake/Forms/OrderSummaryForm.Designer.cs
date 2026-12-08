@@ -1,4 +1,4 @@
-﻿namespace SweetLakeBakeryChalchi.Forms
+﻿namespace FountainCityBakery.Branches.SweetLake.Forms
 {
     partial class OrderSummaryForm
     {

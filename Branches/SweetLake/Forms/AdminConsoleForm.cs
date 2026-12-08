@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SweetLakeBakeryChalchi.Forms
+namespace FountainCityBakery.Branches.SweetLake.Forms
 {
     public partial class AdminConsoleForm : Form
     {

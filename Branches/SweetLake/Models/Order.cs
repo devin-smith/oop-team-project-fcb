@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace SweetLakeBakeryChalchi.Models
+namespace FountainCityBakery.Branches.SweetLake.Models
 {
     public class Order
     {
