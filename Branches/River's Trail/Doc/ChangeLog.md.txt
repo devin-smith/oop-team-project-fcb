@@ -1,0 +1,6 @@
+10/25-changed order form from txt box to combobox with options
+
+10/26-added datepicker and made the forms to save to
+
+10/27-made the datagridview on the summary form work
+
