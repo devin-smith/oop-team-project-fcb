@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminLoginForm));
             labelTitle = new Label();
             labelDescription = new Label();
             labelUsername = new Label();
@@ -136,6 +137,7 @@
             Controls.Add(labelUsername);
             Controls.Add(labelDescription);
             Controls.Add(labelTitle);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             MinimumSize = new Size(800, 600);
             Name = "AdminLoginForm";
             Text = "Olive Branch Bakes - Administrator Login";

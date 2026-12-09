@@ -13,6 +13,7 @@ namespace FountainCityBakery.Classes
         // Branding
         public const string CompanyName = "Fountain City Bakery";
         public const string Tagline = "Prattville's Source for Baked Goods";
+        public static readonly Size FormSize = new Size(820, 540);
 
         // Common Text
         public const string WelcomeMessage = "Welcome Back, Admin!";

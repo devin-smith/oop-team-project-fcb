@@ -7,11 +7,13 @@ namespace FountainCityBakery.Admin
         public AdminConsoleForm()
         {
             InitializeComponent();
+            this.Size = AdminTheme.FormSize;
+            this.StartPosition = FormStartPosition.CenterScreen;
 
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
             buttonCottonGin.Enabled = false;
-            buttonRiversTrail.Enabled = true;
+            buttonRiversTrail.Enabled = false;
             buttonSwetLake.Enabled = false;
             buttonCaptialHill.Enabled = false;
             buttonCootersPond.Enabled = false;
@@ -48,8 +50,6 @@ namespace FountainCityBakery.Admin
 
             // Register navigation events
             labelSignOut.Click += labelSignOut_Click;
-            buttonExit.Click += buttonExit_Click;
-            buttonHeritagePark.Click += buttonHeritagePark_Click;
 
             // Sign Out hover effects
             labelSignOut.MouseEnter += (sender, e) =>
@@ -59,12 +59,12 @@ namespace FountainCityBakery.Admin
                 labelSignOut.ForeColor = AdminTheme.LinkColor;
         }
 
-        private void label3_Click(object sender, EventArgs e)
+        private void label3_Click(object? sender, EventArgs e)
         {
 
         }
 
-        private void labelSignOut_Click(object sender, EventArgs e)
+        private void labelSignOut_Click(object? sender, EventArgs e)
         {
             Hide();
 
@@ -81,12 +81,12 @@ namespace FountainCityBakery.Admin
             }
         }
 
-        private void buttonExit_Click(object sender, EventArgs e)
+        private void buttonExit_Click(object? sender, EventArgs e)
         {
             Application.Exit();
         }
 
-        private void buttonHeritagePark_Click(object sender, EventArgs e)
+        private void buttonHeritagePark_Click(object? sender, EventArgs e)
         {
             Hide();
 
@@ -103,36 +103,25 @@ namespace FountainCityBakery.Admin
             }
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void button1_Click(object? sender, EventArgs e)
         {
 
         }
 
-        private void buttonRiversTrail_Click(object sender, EventArgs e)
-        {
-            Hide();
-
-            try
-            {
-                using (var branch = new Branches.RiversTrail.AdminLogin())
-                {
-                    branch.ShowDialog();
-                }
-            }
-            finally
-            {
-                Show();
-            }
-        }
-
-        private void AdminConsoleForm_Load(object sender, EventArgs e)
+        private void buttonRiversTrail_Click(object? sender, EventArgs e)
         {
 
         }
 
-        private void buttonCottonGin_Click(object sender, EventArgs e)
+        private void AdminConsoleForm_Load(object? sender, EventArgs e)
         {
 
         }
+
+        private void buttonCottonGin_Click(object? sender, EventArgs e)
+        {
+
+        }
+
     }
 }

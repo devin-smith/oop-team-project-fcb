@@ -4,9 +4,11 @@ using System.Linq;
 using System.Windows.Forms;
 using FountainCityBakery.Branches.HeritagePark.Models;
 using FountainCityBakery.Branches.HeritagePark.Services;
+using System.Runtime.Versioning;
 
 namespace FountainCityBakery.Branches.HeritagePark.Forms
 {
+    [SupportedOSPlatform("windows6.1")]
     public partial class CustomerOrderForm : BaseForm
     {
         private MenuService menuService = new MenuService();
@@ -28,7 +30,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
             buttonRemoveCart.Click += buttonRemoveCart_Click;
         }
 
-        private void CustomerOrderForm_Load(object sender, EventArgs e)
+        private void CustomerOrderForm_Load(object? sender, EventArgs e)
         {
             LoadCategories();
             LoadProducts();
@@ -52,13 +54,15 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         {
             listProducts.Items.Clear();
 
+            string category = comboCategory.SelectedItem?.ToString()
+                ?? "All Products";
+
             var products = menuService.GetAvailableProducts(dateMenu.Value);
 
-            if (comboCategory.SelectedItem != null &&
-                comboCategory.SelectedItem.ToString() != "All Products")
+            if (category != "All Products")
             {
                 products = menuService.GetProductsByCategory(
-                    comboCategory.SelectedItem.ToString(),
+                    category,
                     dateMenu.Value);
             }
 
@@ -86,7 +90,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         }
 
 
-        private void buttonAddCart_Click(object sender, EventArgs e)
+        private void buttonAddCart_Click(object? sender, EventArgs e)
         {
             if (listProducts.SelectedItem is Product product)
             {
@@ -122,7 +126,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
 
 
 
-        private void buttonUpdateCart_Click(object sender, EventArgs e)
+        private void buttonUpdateCart_Click(object? sender, EventArgs e)
         {
             if (listCart.SelectedItem is CartItem item)
             {
@@ -152,7 +156,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
         }
 
 
-        private void buttonRemoveCart_Click(object sender, EventArgs e)
+        private void buttonRemoveCart_Click(object? sender, EventArgs e)
         {
             if (listCart.SelectedItem is CartItem item)
             {
@@ -161,26 +165,26 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
             }
         }
 
-        private void comboCategory_SelectedIndexChanged(object sender, EventArgs e)
+        private void comboCategory_SelectedIndexChanged(object? sender, EventArgs e)
         {
             LoadProducts();
         }
 
-        private void dateMenu_ValueChanged(object sender, EventArgs e)
+        private void dateMenu_ValueChanged(object? sender, EventArgs e)
         {
             LoadProducts();
         }
 
-        private void labelQuantity_Click(object sender, EventArgs e) { }
-        private void labelProduct_Click(object sender, EventArgs e) { }
-        private void numericQuantity_ValueChanged(object sender, EventArgs e) { }
-        private void labelPickupDate_Click(object sender, EventArgs e) { }
-        private void label1_Click(object sender, EventArgs e) { }
-        private void comboBoxProduct_SelectedIndexChanged(object sender, EventArgs e) { }
+        private void labelQuantity_Click(object? sender, EventArgs e) { }
+        private void labelProduct_Click(object? sender, EventArgs e) { }
+        private void numericQuantity_ValueChanged(object? sender, EventArgs e) { }
+        private void labelPickupDate_Click(object? sender, EventArgs e) { }
+        private void label1_Click(object? sender, EventArgs e) { }
+        private void comboBoxProduct_SelectedIndexChanged(object? sender, EventArgs e) { }
 
 
         private void buttonOrderSummary_Click(
-            object sender, EventArgs e)
+            object? sender, EventArgs e)
         {
             if (cartService.Items.Count == 0)
             {

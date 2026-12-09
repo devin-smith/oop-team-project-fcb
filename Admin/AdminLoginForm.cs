@@ -16,6 +16,8 @@ namespace FountainCityBakery.Admin
         public AdminLoginForm()
         {
             InitializeComponent();
+            this.Size = AdminTheme.FormSize;
+            this.StartPosition = FormStartPosition.CenterScreen;
 
             // Configure login controls
             buttonSignIn.Enabled = true;
@@ -23,6 +25,7 @@ namespace FountainCityBakery.Admin
             AcceptButton = buttonSignIn;
             labelError.Visible = false;
             labelError.ForeColor = Color.DarkRed;
+
 
             // Apply centralized theme
             AdminTheme.Apply(this);
@@ -50,17 +53,17 @@ namespace FountainCityBakery.Admin
             flowLayoutPanel1.BackColor = AdminTheme.SecondaryColor;
         }
 
-        private void AdminLoginForm_Load(object sender, EventArgs e)
+        private void AdminLoginForm_Load(object? sender, EventArgs e)
         {
 
         }
 
-        private void panel1_Paint(object sender, PaintEventArgs e)
+        private void panel1_Paint(object? sender, PaintEventArgs e)
         {
 
         }
 
-        private void buttonSignIn_Click(object sender, EventArgs e)
+        private void buttonSignIn_Click(object? sender, EventArgs e)
         {
             string username = textBoxUsername.Text.Trim();
             string password = textBoxPassword.Text;
@@ -93,12 +96,12 @@ namespace FountainCityBakery.Admin
             }
         }
 
-        private void label5_Click(object sender, EventArgs e)
+        private void label5_Click(object? sender, EventArgs e)
         {
 
         }
 
-        private void buttonExit_Click(object sender, EventArgs e)
+        private void buttonExit_Click(object? sender, EventArgs e)
         {
             Application.Exit();
         }
