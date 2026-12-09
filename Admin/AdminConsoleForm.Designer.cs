@@ -62,7 +62,7 @@
             label3.AutoSize = true;
             label3.Location = new Point(658, 33);
             label3.Name = "label3";
-            label3.Size = new Size(96, 17);
+            label3.Size = new Size(189, 36);
             label3.TabIndex = 8;
             label3.Text = "Admin Console";
             label3.Click += label3_Click;
@@ -72,7 +72,7 @@
             label2.AutoSize = true;
             label2.Location = new Point(148, 82);
             label2.Name = "label2";
-            label2.Size = new Size(213, 17);
+            label2.Size = new Size(414, 36);
             label2.TabIndex = 7;
             label2.Text = "Prattville's Source for Baked Goods";
             // 
@@ -82,7 +82,7 @@
             label1.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.Location = new Point(145, 50);
             label1.Name = "label1";
-            label1.Size = new Size(251, 32);
+            label1.Size = new Size(499, 65);
             label1.TabIndex = 6;
             label1.Text = "Fountain City Bakery";
             // 
@@ -104,7 +104,7 @@
             labelWelcome.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelWelcome.Location = new Point(603, 65);
             labelWelcome.Name = "labelWelcome";
-            labelWelcome.Size = new Size(151, 17);
+            labelWelcome.Size = new Size(297, 36);
             labelWelcome.TabIndex = 9;
             labelWelcome.Text = "Welcome Back, Admin!";
             // 
@@ -114,7 +114,7 @@
             labelSignOut.ForeColor = Color.OliveDrab;
             labelSignOut.Location = new Point(639, 82);
             labelSignOut.Name = "labelSignOut";
-            labelSignOut.Size = new Size(115, 17);
+            labelSignOut.Size = new Size(228, 36);
             labelSignOut.TabIndex = 10;
             labelSignOut.Text = "Not you? Sign Out";
             // 
@@ -124,7 +124,7 @@
             label6.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.Location = new Point(453, 146);
             label6.Name = "label6";
-            label6.Size = new Size(159, 25);
+            label6.Size = new Size(316, 51);
             label6.TabIndex = 12;
             label6.Text = "Choose a Branch";
             // 
@@ -133,7 +133,7 @@
             buttonExit.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             buttonExit.Location = new Point(40, 423);
             buttonExit.Name = "buttonExit";
-            buttonExit.Size = new Size(714, 45);
+            buttonExit.Size = new Size(713, 45);
             buttonExit.TabIndex = 20;
             buttonExit.Text = "Exit";
             buttonExit.UseVisualStyleBackColor = true;
@@ -217,7 +217,7 @@
             // 
             // AdminConsoleForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(14F, 36F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.AntiqueWhite;
             ClientSize = new Size(800, 510);
