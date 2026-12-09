@@ -41,6 +41,8 @@
             buttonSignIn = new Button();
             flowLayoutPanel1 = new FlowLayoutPanel();
             pictureBox2 = new PictureBox();
+            buttonExit = new Button();
+            labelError = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
@@ -87,7 +89,7 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(456, 145);
+            label4.Location = new Point(454, 146);
             label4.Name = "label4";
             label4.Size = new Size(75, 25);
             label4.TabIndex = 5;
@@ -96,7 +98,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(456, 181);
+            label5.Location = new Point(453, 182);
             label5.Name = "label5";
             label5.Size = new Size(67, 17);
             label5.TabIndex = 6;
@@ -106,7 +108,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(455, 238);
+            label6.Location = new Point(452, 239);
             label6.Name = "label6";
             label6.Size = new Size(64, 17);
             label6.TabIndex = 7;
@@ -115,7 +117,7 @@
             // textBoxUsername
             // 
             textBoxUsername.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBoxUsername.Location = new Point(456, 201);
+            textBoxUsername.Location = new Point(453, 202);
             textBoxUsername.Name = "textBoxUsername";
             textBoxUsername.Size = new Size(300, 29);
             textBoxUsername.TabIndex = 8;
@@ -123,17 +125,18 @@
             // textBoxPassword
             // 
             textBoxPassword.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBoxPassword.Location = new Point(456, 258);
+            textBoxPassword.Location = new Point(453, 259);
             textBoxPassword.Name = "textBoxPassword";
             textBoxPassword.Size = new Size(300, 29);
             textBoxPassword.TabIndex = 9;
+            textBoxPassword.UseSystemPasswordChar = true;
             // 
             // buttonSignIn
             // 
             buttonSignIn.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            buttonSignIn.Location = new Point(451, 414);
+            buttonSignIn.Location = new Point(454, 305);
             buttonSignIn.Name = "buttonSignIn";
-            buttonSignIn.Size = new Size(305, 45);
+            buttonSignIn.Size = new Size(301, 45);
             buttonSignIn.TabIndex = 10;
             buttonSignIn.Text = "SIGN IN";
             buttonSignIn.UseVisualStyleBackColor = true;
@@ -159,6 +162,28 @@
             pictureBox2.TabIndex = 22;
             pictureBox2.TabStop = false;
             // 
+            // buttonExit
+            // 
+            buttonExit.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            buttonExit.Location = new Point(39, 423);
+            buttonExit.Name = "buttonExit";
+            buttonExit.Size = new Size(714, 45);
+            buttonExit.TabIndex = 23;
+            buttonExit.Text = "Exit";
+            buttonExit.UseVisualStyleBackColor = true;
+            buttonExit.Click += buttonExit_Click;
+            // 
+            // labelError
+            // 
+            labelError.AutoSize = true;
+            labelError.ForeColor = Color.FromArgb(192, 0, 0);
+            labelError.Location = new Point(454, 389);
+            labelError.Name = "labelError";
+            labelError.Size = new Size(184, 17);
+            labelError.TabIndex = 24;
+            labelError.Text = "Invalid username or password";
+            labelError.Visible = false;
+            // 
             // AdminLoginForm
             // 
             AcceptButton = buttonSignIn;
@@ -166,6 +191,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.AntiqueWhite;
             ClientSize = new Size(800, 499);
+            Controls.Add(labelError);
+            Controls.Add(buttonExit);
             Controls.Add(pictureBox2);
             Controls.Add(flowLayoutPanel1);
             Controls.Add(buttonSignIn);
@@ -206,5 +233,7 @@
         private Button buttonSignIn;
         private FlowLayoutPanel flowLayoutPanel1;
         private PictureBox pictureBox2;
+        private Button buttonExit;
+        private Label labelError;
     }
 }

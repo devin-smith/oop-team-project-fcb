@@ -37,7 +37,7 @@ namespace FountainCityBakery.Classes
 
         // Background and Foreground Colors
         public static readonly Color BackgroundColor =
-            ColorTranslator.FromHtml("#FFFFFF");
+            ColorTranslator.FromHtml("#FAF6EB");
 
         public static readonly Color ForegroundColor =
             ColorTranslator.FromHtml("#222222");
@@ -46,6 +46,7 @@ namespace FountainCityBakery.Classes
             ColorTranslator.FromHtml("#F5F5F5");
 
         public static readonly Color ButtonTextColor = Color.White;
+        public static readonly Color ExitColor = Color.DarkRed;
 
         // Disabled Button Colors
         public static readonly Color DisabledButtonColor =
@@ -143,6 +144,15 @@ namespace FountainCityBakery.Classes
                     ApplyControls(control.Controls);
                 }
             }
+        }
+
+        public static void ApplyExitButton(Button button)
+        {
+            button.BackColor = ExitColor;
+            button.ForeColor = Color.White;
+            button.FlatStyle = FlatStyle.Flat;
+            button.FlatAppearance.BorderSize = 0;
+            button.UseVisualStyleBackColor = false;
         }
     }
 }

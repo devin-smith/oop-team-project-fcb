@@ -1,4 +1,13 @@
-﻿using FountainCityBakery.Classes;
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using FountainCityBakery.Classes;
 
 namespace FountainCityBakery.Admin
 {
@@ -11,13 +20,16 @@ namespace FountainCityBakery.Admin
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
             buttonCottonGin.Enabled = false;
+
             buttonRiversTrail.Enabled = true;
-            buttonSwetLake.Enabled = false;
+            buttonSwetLake.Enabled = true;
+
             buttonCaptialHill.Enabled = false;
             buttonCootersPond.Enabled = false;
 
             // Apply centralized theme
             AdminTheme.Apply(this);
+            AdminTheme.ApplyExitButton(buttonExit);
 
             // Window title
             Text = AdminTheme.CompanyName + " - " + AdminTheme.ConsoleTitle;
@@ -109,11 +121,16 @@ namespace FountainCityBakery.Admin
 
         private void buttonRiversTrail_Click(object sender, EventArgs e)
         {
+
+        }
+
+        private void buttonSwetLake_Click(object sender, EventArgs e)
+        {
             Hide();
 
             try
             {
-                using (var branch = new Branches.RiversTrail.AdminLogin())
+                using (var branch = new Branches.SweetLake.Forms.AdminLoginForm())
                 {
                     branch.ShowDialog();
                 }
@@ -124,7 +141,7 @@ namespace FountainCityBakery.Admin
             }
         }
 
-        private void AdminConsoleForm_Load(object sender, EventArgs e)
+        private void label4_Click(object sender, EventArgs e)
         {
 
         }
