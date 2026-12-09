@@ -1,4 +1,6 @@
-﻿namespace FountainCityBakery.Admin
+﻿using FountainCityBakery.Branches.Cottongin.Forms;
+
+namespace FountainCityBakery.Admin
 {
     partial class AdminConsoleForm
     {
@@ -147,6 +149,7 @@
             buttonCottonGin.TabIndex = 14;
             buttonCottonGin.Text = "Cotton Gin";
             buttonCottonGin.UseVisualStyleBackColor = true;
+            buttonCottonGin.Click += ButtonCottonGin_Click;
             // 
             // buttonHeritagePark
             // 
@@ -157,6 +160,7 @@
             buttonHeritagePark.TabIndex = 15;
             buttonHeritagePark.Text = "Heritage Park";
             buttonHeritagePark.UseVisualStyleBackColor = true;
+            buttonHeritagePark.Click += buttonHeritagePark_Click;
             // 
             // buttonRiversTrail
             // 
@@ -247,6 +251,11 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
+        }
+
+        private void ButtonCottonGin_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         #endregion

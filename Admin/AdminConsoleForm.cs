@@ -149,5 +149,43 @@ namespace FountainCityBakery.Admin
                 Show();
             }
         }
+
+        private void buttonCottonGin_Click(object sender, EventArgs e)
+        {
+            Hide();
+            try
+            {
+                using (var branch = new Branches.Cottongin.Forms.AdminLoginForm())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
+        }
+
+        private void buttonCaptialHill_Click(object sender, EventArgs e)
+        {
+            Hide();
+
+            try
+            {
+                using (var branch = new Branches.SweetLake.Forms.AdminLoginForm())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
