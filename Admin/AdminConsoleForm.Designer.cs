@@ -147,6 +147,7 @@
             buttonCottonGin.TabIndex = 14;
             buttonCottonGin.Text = "Cotton Gin";
             buttonCottonGin.UseVisualStyleBackColor = true;
+            
             // 
             // buttonHeritagePark
             // 
@@ -157,6 +158,7 @@
             buttonHeritagePark.TabIndex = 15;
             buttonHeritagePark.Text = "Heritage Park";
             buttonHeritagePark.UseVisualStyleBackColor = true;
+            buttonHeritagePark.Click += buttonHeritagePark_Click;
             // 
             // buttonRiversTrail
             // 
@@ -242,7 +244,7 @@
             Name = "AdminConsoleForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Fountain City Bakery - Admin Console";
-            Load += AdminConsoleForm_Load;
+            //Load += AdminConsoleForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);

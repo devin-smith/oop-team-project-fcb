@@ -10,11 +10,13 @@ namespace FountainCityBakery.Admin
 
             // Configure branch availability
             buttonHeritagePark.Enabled = true;
-            buttonCottonGin.Enabled = false;
+            buttonCottonGin.Enabled = true;
+
             buttonRiversTrail.Enabled = true;
-            buttonSwetLake.Enabled = false;
-            buttonCaptialHill.Enabled = false;
-            buttonCootersPond.Enabled = false;
+            buttonSwetLake.Enabled = true;
+
+            buttonCaptialHill.Enabled = true;
+            buttonCootersPond.Enabled = true;
 
             // Apply centralized theme
             AdminTheme.Apply(this);
@@ -108,6 +110,23 @@ namespace FountainCityBakery.Admin
         }
 
         private void buttonRiversTrail_Click(object sender, EventArgs e)
+        {
+            Hide();
+
+            try
+            {
+                using (var branch = new Branches.RiversTrail.AdminLogin())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
+        }
+
+        private void buttonSwetLake_Click(object sender, EventArgs e)
         {
             Hide();
 
