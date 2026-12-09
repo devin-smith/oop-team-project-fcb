@@ -44,7 +44,7 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
             buttonPreviousConsole.Click += buttonPreviousConsole_Click;
         }
 
-        private void buttonLogin_Click(object sender, EventArgs e)
+        private void buttonLogin_Click(object? sender, EventArgs e)
         {
             string username = textUsername.Text.Trim();
             string password = textPassword.Text;
@@ -74,12 +74,12 @@ namespace FountainCityBakery.Branches.HeritagePark.Forms
             }
         }
 
-        private void buttonPreviousConsole_Click(object sender, EventArgs e)
+        private void buttonPreviousConsole_Click(object? sender, EventArgs e)
         {
             Close();
         }
 
-        private void textPassword_TextChanged(object sender, EventArgs e)
+        private void textPassword_TextChanged(object? sender, EventArgs e)
         {
         }
 
