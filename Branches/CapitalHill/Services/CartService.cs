@@ -1,10 +1,10 @@
-﻿using OliveBranchBakes___Fisher.Models;
+﻿using FountainCityBakery.Branches.CapitalHill.Models;
 using System.Linq;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Services
+namespace FountainCityBakery.Branches.CapitalHill.Services
 {
     public class CartService
     {

@@ -6,10 +6,10 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 using System.Linq;
-using OliveBranchBakes___Fisher.Models;
-using OliveBranchBakes___Fisher.Services;
+using FountainCityBakery.Branches.CapitalHill.Models;
+using FountainCityBakery.Branches.CapitalHill.Services;
 
-namespace OliveBranchBakes___Fisher.Forms //This form will display the order summary and allow the user to edit their order or return to the home page.
+namespace FountainCityBakery.Branches.CapitalHill.Forms //This form will display the order summary and allow the user to edit their order or return to the home page.
 {
     public partial class FrmOrderSummary : Form
     {

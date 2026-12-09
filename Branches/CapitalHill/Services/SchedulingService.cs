@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.Data;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Services
+namespace FountainCityBakery.Branches.CapitalHill.Services
 {
     public  class SchedulingService 
-    {
+    {   
 
         public bool IsOrderAllowed(DateTime orderTime)
         {

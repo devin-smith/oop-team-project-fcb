@@ -1,6 +1,6 @@
-using OliveBranchBakes___Fisher.Forms;
+using FountainCityBakery.Branches.CapitalHill.Forms;
 
-namespace OliveBranchBakes___Fisher
+namespace FountainCityBakery.Branches.CapitalHill
 {
     public partial class frmWelcome : Form
     {

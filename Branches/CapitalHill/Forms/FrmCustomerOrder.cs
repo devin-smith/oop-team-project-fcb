@@ -1,6 +1,4 @@
-﻿using OliveBranchBakes___Fisher.Models;
-using OliveBranchBakes___Fisher.Services;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,9 +6,11 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 using System.Linq;
+using FountainCityBakery.Branches.CapitalHill.Models;
+using FountainCityBakery.Branches.CapitalHill.Services;
 
 
-namespace OliveBranchBakes___Fisher.Forms
+namespace FountainCityBakery.Branches.CapitalHill.Forms
 {
     public partial class FrmCustomerOrder : Form // This form will allow the user to select items from the menu, add them to their cart, and review their order before submitting it.
     {

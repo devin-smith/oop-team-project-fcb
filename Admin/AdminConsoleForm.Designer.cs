@@ -188,6 +188,7 @@
             buttonCaptialHill.TabIndex = 18;
             buttonCaptialHill.Text = "Capital Hill";
             buttonCaptialHill.UseVisualStyleBackColor = true;
+            buttonCaptialHill.Click += buttonCaptialHill_Click;
             // 
             // buttonCootersPond
             // 

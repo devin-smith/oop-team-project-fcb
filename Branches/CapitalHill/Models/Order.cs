@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Models
+namespace FountainCityBakery.Branches.CapitalHill.Models
 {
     public class Order
     {

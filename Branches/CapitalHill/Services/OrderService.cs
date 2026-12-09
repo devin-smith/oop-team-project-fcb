@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
-using OliveBranchBakes___Fisher.Models;
+using FountainCityBakery.Branches.CapitalHill.Models;
 
-namespace OliveBranchBakes___Fisher.Services
+namespace FountainCityBakery.Branches.CapitalHill.Services
 { 
     public class OrderService
     {

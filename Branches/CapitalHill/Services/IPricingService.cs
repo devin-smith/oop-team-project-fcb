@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Services
+namespace FountainCityBakery.Branches.CapitalHill.Services
 {
     public interface IPricingService
     {

@@ -1,4 +1,4 @@
-﻿using OliveBranchBakes___Fisher.Services;
+﻿using FountainCityBakery.Branches.CapitalHill.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -7,7 +7,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace OliveBranchBakes___Fisher.Forms
+namespace FountainCityBakery.Branches.CapitalHill.Forms
 {
     public partial class FrmCustomerAccount : Form
     {

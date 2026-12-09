@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Services
+namespace FountainCityBakery.Branches.CapitalHill.Services
 {
     public class PricingService : IPricingService // This class is used to calculate the price of an order based on the order details.
     {

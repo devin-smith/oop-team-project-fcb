@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OliveBranchBakes___Fisher.Models
+namespace FountainCityBakery.Branches.CapitalHill.Models
 {
     public abstract class BakeryMenuItem  //This class is used to create a product object that will be used to store the product information in the database.
     {

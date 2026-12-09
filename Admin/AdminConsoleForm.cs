@@ -22,7 +22,7 @@ namespace FountainCityBakery.Admin
             buttonCottonGin.Enabled = false;
             buttonRiversTrail.Enabled = true;
             buttonSwetLake.Enabled = false;
-            buttonCaptialHill.Enabled = false;
+            buttonCaptialHill.Enabled = true;
             buttonCootersPond.Enabled = false;
 
             // Apply centralized theme
@@ -123,6 +123,23 @@ namespace FountainCityBakery.Admin
             try
             {
                 using (var branch = new Branches.HeritagePark.Forms.AdminLoginForm())
+                {
+                    branch.ShowDialog();
+                }
+            }
+            finally
+            {
+                Show();
+            }
+        }
+
+        private void buttonCaptialHill_Click(object sender, EventArgs e)
+        {
+            Hide();
+
+            try
+            {
+                using (var branch = new Branches.CapitalHill.Forms.FrmAdminLogin()) //CapitalHill branch form should be used here
                 {
                     branch.ShowDialog();
                 }
