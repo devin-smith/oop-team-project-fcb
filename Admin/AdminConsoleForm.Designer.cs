@@ -41,7 +41,7 @@
             buttonCottonGin = new Button();
             buttonHeritagePark = new Button();
             buttonRiversTrail = new Button();
-            buttonSwetLake = new Button();
+            buttonSweetLake = new Button();
             buttonCaptialHill = new Button();
             buttonCootersPond = new Button();
             pictureBox2 = new PictureBox();
@@ -172,15 +172,15 @@
             buttonRiversTrail.UseVisualStyleBackColor = true;
             buttonRiversTrail.Click += buttonRiversTrail_Click;
             // 
-            // buttonSwetLake
+            // buttonSweetLake
             // 
-            buttonSwetLake.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonSwetLake.Location = new Point(453, 294);
-            buttonSwetLake.Name = "buttonSwetLake";
-            buttonSwetLake.Size = new Size(300, 34);
-            buttonSwetLake.TabIndex = 17;
-            buttonSwetLake.Text = "Sweet Lake";
-            buttonSwetLake.UseVisualStyleBackColor = true;
+            buttonSweetLake.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            buttonSweetLake.Location = new Point(453, 294);
+            buttonSweetLake.Name = "buttonSweetLake";
+            buttonSweetLake.Size = new Size(300, 34);
+            buttonSweetLake.TabIndex = 17;
+            buttonSweetLake.Text = "Sweet Lake";
+            buttonSweetLake.UseVisualStyleBackColor = true;
             // 
             // buttonCaptialHill
             // 
@@ -225,7 +225,7 @@
             Controls.Add(pictureBox2);
             Controls.Add(buttonCootersPond);
             Controls.Add(buttonCaptialHill);
-            Controls.Add(buttonSwetLake);
+            Controls.Add(buttonSweetLake);
             Controls.Add(buttonRiversTrail);
             Controls.Add(buttonHeritagePark);
             Controls.Add(buttonCottonGin);
@@ -267,7 +267,7 @@
         private Button buttonCottonGin;
         private Button buttonHeritagePark;
         private Button buttonRiversTrail;
-        private Button buttonSwetLake;
+        private Button buttonSweetLake;
         private Button buttonCaptialHill;
         private Button buttonCootersPond;
         private PictureBox pictureBox2;

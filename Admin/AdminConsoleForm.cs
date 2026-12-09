@@ -14,7 +14,7 @@ namespace FountainCityBakery.Admin
             buttonHeritagePark.Enabled = true;
             buttonCottonGin.Enabled = false;
             buttonRiversTrail.Enabled = false;
-            buttonSwetLake.Enabled = false;
+            buttonSweetLake.Enabled = false;
             buttonCaptialHill.Enabled = false;
             buttonCootersPond.Enabled = false;
 
